@@ -17,84 +17,92 @@ msgid ""
 msgstr ""
 "Project-Id-Version: apt 1.0.5\n"
 "Report-Msgid-Bugs-To: APT Development Team <deity@lists.debian.org>\n"
-"POT-Creation-Date: 2025-10-21 19:28+0200\n"
-"PO-Revision-Date: 2012-09-25 20:19+0300\n"
-"Last-Translator: A. Bondarenko <artem.brz@gmail.com>\n"
+"POT-Creation-Date: 2025-11-10 10:36+0000\n"
+"PO-Revision-Date: 2025-11-25 20:25+0200\n"
+"Last-Translator: Andriy Pysyk <ep.nestor@gmail.com>\n"
 "Language-Team: Українська <uk@li.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.1\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.6\n"
 
 #: apt-pkg/acquire-item.cc
 msgid ""
 "Updating from such a repository can't be done securely, and is therefore "
 "disabled by default."
 msgstr ""
+"Оновлення з такого репозиторію не може бути виконане безпечно, тому воно "
+"типово вимкнено."
 
 #: apt-pkg/acquire-item.cc
 msgid ""
 "Data from such a repository can't be authenticated and is therefore "
 "potentially dangerous to use."
 msgstr ""
+"Дані з такого сховища не можуть бути автентифіковані, тому їх використання "
+"потенційно небезпечне."
 
 #: apt-pkg/acquire-item.cc
 msgid ""
 "See apt-secure(8) manpage for repository creation and user configuration "
 "details."
 msgstr ""
+"Дивіться сторінку man apt-secure(8) для деталей створення репозиторію та "
+"налаштування користувача."
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
+#, c-format
 msgid "The repository '%s' is no longer signed."
-msgstr "Директорія %s є відхиленою (diverted)"
+msgstr "Репозиторій '%s' більше не підписаний."
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
+#, c-format
 msgid "The repository '%s' no longer has a Release file."
-msgstr "Директорія %s є відхиленою (diverted)"
+msgstr "Репозиторій '%s' більше не має файлу Release."
 
 #: apt-pkg/acquire-item.cc
 msgid ""
 "This is normally not allowed, but the option "
 "Acquire::AllowDowngradeToInsecureRepositories was given to override it."
 msgstr ""
+"Зазвичай це не дозволено, але для перевизначення було надано опцію "
+"Acquire::AllowDowngradeToInsecureRepositories."
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
+#, c-format
 msgid "The repository '%s' is not signed."
-msgstr "Директорія %s є відхиленою (diverted)"
+msgstr "Репозиторій '%s' не підписаний."
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
+#, c-format
 msgid "The repository '%s' does not have a Release file."
-msgstr "Директорія %s є відхиленою (diverted)"
+msgstr "Репозиторій '%s' не має файлу Release."
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
+#, c-format
 msgid "The repository '%s' provides only weak security information."
-msgstr "Директорія %s є відхиленою (diverted)"
+msgstr "Репозиторій '%s' надає лише слабку інформацію про безпеку."
 
 #: apt-pkg/acquire-item.cc ftparchive/writer.cc
 #, c-format
 msgid "Failed to readlink %s"
-msgstr "Не вдалося прочитати посилання (readlink) %s"
+msgstr "Не вдалося прочитати, куди вказує символьне посилання %s"
 
 #: apt-pkg/acquire-item.cc ftparchive/cachedb.cc methods/rred.cc
 #, c-format
 msgid "Failed to stat %s"
-msgstr "Не вдалося одержати атрибути %s"
+msgstr "Не вдалося отримати інформацію про файл %s"
 
 #: apt-pkg/acquire-item.cc
 msgid "Hash Sum mismatch"
-msgstr "Невідповідність хешу MD5Sum"
+msgstr "Невідповідність хеш-суми"
 
 #: apt-pkg/acquire-item.cc
 msgid "Insufficient information available to perform this download securely"
-msgstr ""
+msgstr "Недостатньо інформації для безпечного виконання цього завантаження"
 
 #: apt-pkg/acquire-item.cc apt-pkg/contrib/fileutl.cc
 #, c-format
@@ -106,14 +114,12 @@ msgid "Size mismatch"
 msgstr "Невідповідність розміру"
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy
 msgid "Invalid file format"
-msgstr "Невірна дія %s"
+msgstr "Недійсний формат файлу"
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy
 msgid "Signature error"
-msgstr "Помилка запису"
+msgstr "Помилка підпису"
 
 #. TRANSLATORS: %s is a single techy word like 'NODATA'
 #: apt-pkg/acquire-item.cc methods/gpgv.cc
@@ -122,22 +128,25 @@ msgid ""
 "Clearsigned file isn't valid, got '%s' (does the network require "
 "authentication?)"
 msgstr ""
+"Файл з чистим підписом недійсний, отримано '%s' (мережа вимагає "
+"автентифікацію?)"
 
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "An error occurred during the signature verification. The repository is not "
 "updated and the previous index files will be used. OpenPGP signature "
 "verification failed: %s: %s"
 msgstr ""
-"Виникла помилка під час перевірки підпису. Репозиторій не оновлено, "
-"попередні індексні файли будуть використані. Помилка GPG: %s: %s\n"
+"Під час перевірки підпису сталася помилка. Репозиторій не оновлено, і будуть "
+"використані попередні файли індексу. Перевірка підпису OpenPGP не вдалася: "
+"%s: %s"
 
 #. Invalid signature file, reject (LP: #346386) (Closes: #627642)
 #: apt-pkg/acquire-item.cc
 #, c-format
 msgid "OpenPGP signature verification failed: %s: %s"
-msgstr ""
+msgstr "Неуспішна перевірка підпису OpenPGP: %s: %s"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
@@ -145,6 +154,8 @@ msgid ""
 "Skipping acquire of configured file '%s' as repository '%s' doesn't have the "
 "component '%s' (component misspelt in sources.list?)"
 msgstr ""
+"Пропускається отримання налаштованого файлу '%s', оскільки репозиторій '%s' "
+"не має компонента '%s' (компонент записано з помилкою в sources.list?)"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
@@ -152,6 +163,8 @@ msgid ""
 "Skipping acquire of configured file '%s' as repository '%s' doesn't support "
 "architecture '%s'"
 msgstr ""
+"Пропускається отримання налаштованого файлу '%s', оскільки репозиторій '%s' "
+"не підтримує архітектуру '%s'"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
@@ -159,6 +172,8 @@ msgid ""
 "Skipping acquire of configured file '%s' as repository '%s' does not seem to "
 "provide it (sources.list entry misspelt?)"
 msgstr ""
+"Пропускається отримання налаштованого файлу '%s', оскільки репозиторій '%s', "
+"здається, його не надає (запис sources.list містить помилку?)"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
@@ -166,6 +181,8 @@ msgid ""
 "Skipping acquire of configured file '%s' as repository '%s' provides only "
 "weak security information for it"
 msgstr ""
+"Пропускається отримання налаштованого файлу '%s', оскільки репозиторій '%s' "
+"надає лише слабку інформацію про безпеку для нього"
 
 #. TRANSLATOR: The first %s is the URL of the bad Release file, the second is
 #. the time since then the file is invalid - formatted in the same way as in
@@ -176,38 +193,35 @@ msgid ""
 "Release file for %s is expired (invalid since %s). Updates for this "
 "repository will not be applied."
 msgstr ""
-"Файл 'Release' для %s застарів (недійсний з %s). Оновлення для цього "
+"Файл Release для %s застарів (недійсний з %s). Оновлення для цього "
 "репозиторія не будуть застосовані."
 
 #. TRANSLATOR: The first %s is the URL of the bad Release file, the second is
 #. the time until the file will be valid - formatted in the same way as in
 #. the download progress display (e.g. 7d 3h 42min 1s)
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
-#| msgid ""
-#| "Release file for %s is expired (invalid since %s). Updates for this "
-#| "repository will not be applied."
+#, c-format
 msgid ""
 "Release file for %s is not valid yet (invalid for another %s). Updates for "
 "this repository will not be applied."
 msgstr ""
-"Файл 'Release' для %s застарів (недійсний з %s). Оновлення для цього "
-"репозиторія не будуть застосовані."
+"Файл Release для %s ще недійсний (недійсний ще %s). Оновлення для цього "
+"репозиторію не будуть застосовані."
 
 #: apt-pkg/acquire-item.cc
 #, c-format
 msgid "Conflicting distribution: %s (expected %s but got %s)"
-msgstr "Конфліктуючий дистрибутив: %s (очікувався %s, але є %s)"
+msgstr "Конфліктний дистрибутив: %s (очікувався %s, але отримано %s)"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
 msgid "Repository '%s' changed its '%s' value from '%s' to '%s'"
-msgstr ""
+msgstr "Репозиторій '%s' змінив своє значення '%s' з '%s' на '%s'"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
 msgid "Repository '%s' changed its default priority for %s from %hi to %hi."
-msgstr ""
+msgstr "Репозиторій '%s' змінив свій типовий пріоритет для %s з %hi на %hi."
 
 #. TRANSLATOR: the "this" refers to changes in the repository like a new release or owner change
 #: apt-pkg/acquire-item.cc
@@ -215,6 +229,7 @@ msgstr ""
 msgid ""
 "More information about this can be found online in the Release notes at: %s"
 msgstr ""
+"Додаткову інформацію можна знайти онлайн у нотатках до випуску за адресою: %s"
 
 #. TRANSLATOR: %s is the name of the manpage in question, e.g. apt-secure(8)
 #: apt-pkg/acquire-item.cc
@@ -223,11 +238,13 @@ msgid ""
 "This must be accepted explicitly before updates for this repository can be "
 "applied. See %s manpage for details."
 msgstr ""
+"Це має бути явно прийнято, перш ніж можна буде застосувати оновлення для "
+"цього репозиторію. Див. man-сторінку %s для отримання детальної інформації."
 
 #: apt-pkg/acquire-item.cc apt-pkg/update.cc apt-private/private-download.cc
 #, c-format
 msgid "Failed to fetch %s  %s"
-msgstr "Не вдалося завантажити %s  %s"
+msgstr "Не вдалося отримати %s  %s"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
@@ -235,6 +252,8 @@ msgid ""
 "Repositories should provide a clear-signed InRelease file, but none found at "
 "%s."
 msgstr ""
+"Репозиторії повинні надавати файл InRelease з чітким підписом, але його не "
+"знайдено за адресою %s."
 
 #: apt-pkg/acquire-item.cc
 #, c-format
@@ -242,71 +261,75 @@ msgid ""
 "I wasn't able to locate a file for the %s package. This might mean you need "
 "to manually fix this package. (due to missing arch)"
 msgstr ""
-"Я не зміг знайти файл для пакунку %s. Можливо, це значить, що вам потрібно "
-"власноруч виправити цей пакунок. (через відсутність 'arch')"
+"Мені не вдалося знайти файл для пакунку %s. Можливо, вам потрібно виправити "
+"цей пакунок вручну. (через відсутність arch)"
 
 #: apt-pkg/acquire-item.cc
 #, c-format
 msgid "Can't find a source to download version '%s' of '%s'"
-msgstr "Неможливо знайти джерело для завантаження версії '%s' для '%s'"
+msgstr "Не знайдено джерело для завантаження версії ‘%s’ пакунку ‘%s’"
 
 #. TRANSLATOR: %s=%s is sourcename=sourceversion, e.g. apt=1.1
 #: apt-pkg/acquire-item.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Changelog unavailable for %s=%s"
-msgstr "Журнал змін для %s (%s)"
+msgstr "Журнал змін недоступний для %s=%s"
 
 #: apt-pkg/acquire-worker.cc
 #, c-format
 msgid "The method '%s' is explicitly disabled via configuration."
-msgstr ""
+msgstr "Метод '%s' явно вимкнено через конфігурацію."
 
 #: apt-pkg/acquire-worker.cc methods/connect.cc
 #, c-format
 msgid "If you meant to use Tor remember to use %s instead of %s."
 msgstr ""
+"Якщо ви мали намір використовувати Tor, пам’ятайте, що потрібно "
+"використовувати %s замість %s."
 
 #: apt-pkg/acquire-worker.cc
 #, c-format
 msgid "The method driver %s could not be found."
-msgstr "Драйвер для метода %s не знайдено."
+msgstr "Драйвер методу %s не знайдено."
 
 #: apt-pkg/acquire-worker.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Is the package %s installed?"
-msgstr "Перевірте, чи встановлений пакунок 'dpkg-dev'.\n"
+msgstr "Пакунок %s встановлено?"
 
 #: apt-pkg/acquire-worker.cc
 #, c-format
 msgid "Method %s did not start correctly"
-msgstr "Метод %s стартував некоректно"
+msgstr "Метод %s не запустився належним чином"
 
 #: apt-pkg/acquire-worker.cc
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Please insert the disc labeled: '%s' in the drive '%s' and press [Enter]."
 msgstr ""
-"Будь-ласка, вставте диск з поміткою: '%s' в привід '%s' і натисніть Enter."
+"Будь ласка, вставте диск з позначкою: '%s' у привід '%s' та натисніть "
+"[Enter]."
 
 #: apt-pkg/acquire.cc apt-pkg/cdrom.cc
 #, c-format
 msgid "List directory %s is missing."
-msgstr "Відсутня директорія зі списками: %s"
+msgstr "Відсутній каталог списку %s."
 
 #: apt-pkg/acquire.cc
 #, c-format
 msgid "Archives directory %s is missing."
-msgstr "Відсутня директорія для архівів: %s"
+msgstr "Архівна директорія %s відсутня."
 
 #: apt-pkg/acquire.cc
 #, c-format
 msgid "Unable to lock directory %s"
-msgstr "Неможливо заблокувати директорію %s"
+msgstr "Не вдається заблокувати директорію %s"
 
 #: apt-pkg/acquire.cc
 #, c-format
 msgid "No sandbox user '%s' on the system, can not drop privileges"
 msgstr ""
+"Немає користувача пісочниці '%s' у системі, неможливо скасувати привілеї"
 
 #: apt-pkg/acquire.cc
 #, c-format
@@ -314,11 +337,13 @@ msgid ""
 "Download is performed unsandboxed as root as file '%s' couldn't be accessed "
 "by user '%s'."
 msgstr ""
+"Завантаження виконується без ізоляції від імені root, оскільки доступ до "
+"файлу '%s' користувач '%s' не зміг отримати."
 
 #: apt-pkg/acquire.cc apt-pkg/clean.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Clean of %s is not supported"
-msgstr "Тип '%s' індексного файлу не підтримується"
+msgstr "Очищення %s не підтримується"
 
 #. Only warn if there are no sources.list.d.
 #. Only warn if there is no sources.list file.
@@ -327,48 +352,50 @@ msgstr "Тип '%s' індексного файлу не підтримуєть�
 #: apt-pkg/policy.cc apt-pkg/sourcelist.cc
 #, c-format
 msgid "Unable to read %s"
-msgstr "Неможливо прочитати %s"
+msgstr "Не вдалось прочитати %s"
 
 #: apt-pkg/acquire.cc
 #, c-format
 msgid "Retrieving file %li of %li (%s remaining)"
-msgstr "Завантажується файл %li з %li (залишилось %s)"
+msgstr "Отримання файлу %li з %li (залишилося %s)"
 
 #: apt-pkg/acquire.cc
 #, c-format
 msgid "Retrieving file %li of %li"
-msgstr "Завантажується файл %li з %li"
+msgstr "Отримання файлу %li з %li"
 
 #: apt-pkg/algorithms.cc
 #, c-format
 msgid ""
 "The package %s needs to be reinstalled, but I can't find an archive for it."
-msgstr ""
-"Пакунок %s повинен бути перевстановленим, але я не можу знайти його архів."
+msgstr "Пакунок %s потрібно перевстановити, але я не можу знайти його архів."
 
 #: apt-pkg/algorithms.cc
 msgid ""
 "Error, pkgProblemResolver::Resolve generated breaks, this may be caused by "
 "held packages."
 msgstr ""
-"Помилка, pkgProblemResolver::Resolve згенерував зупинку, це може бути "
-"пов'язано з зафіксованими пакунками."
+"Помилка, pkgProblemResolver::Resolve згенерував конфлікти, це може бути "
+"спричинено утримуваними пакунками."
 
 #: apt-pkg/algorithms.cc
 msgid "Unable to correct problems, you have held broken packages."
-msgstr "Неможливо усунути проблеми, ви маєте поламані зафіксовані пакунки."
+msgstr ""
+"Не вдалося виправити проблеми, деякі утримувані пакунки мають зламані "
+"залежності."
 
 #: apt-pkg/cachefile.cc
 msgid "The package lists or status file could not be parsed or opened."
-msgstr "Не можу обробити чи відкрити перелік пакунків чи статусний файл."
+msgstr "Не вдалося проаналізувати або відкрити списки пакунків або файл стану."
 
 #: apt-pkg/cachefile.cc
 msgid "You may want to run apt-get update to correct these problems"
-msgstr "Для виправлення цих помилок Ви можете виконати apt-get update"
+msgstr ""
+"Можливо, вам варто виконати команду apt-get update, щоб виправити ці проблеми"
 
 #: apt-pkg/cachefile.cc methods/mirror.cc
 msgid "The list of sources could not be read."
-msgstr "Неможливо прочитати перелік вихідних кодів."
+msgstr "Список джерел не вдалося прочитати."
 
 #: apt-pkg/cachefilter-patterns.cc apt-pkg/cachefilter.cc
 #: apt-private/private-output.cc
@@ -379,17 +406,17 @@ msgstr "Помилка компіляції регулярного виразу 
 #: apt-pkg/cacheset.cc
 #, c-format
 msgid "Couldn't find task '%s'"
-msgstr "Неможливо знайти завдання '%s'"
+msgstr "Не вдалось знайти завдання '%s'"
 
 #: apt-pkg/cacheset.cc
 #, c-format
 msgid "Couldn't find any package by regex '%s'"
-msgstr "Неможливо знайти ніякий пакунок через рег.вираз '%s'"
+msgstr "Не вдалося знайти жодного пакунку за регулярним виразом '%s'"
 
 #: apt-pkg/cacheset.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Couldn't find any package by glob '%s'"
-msgstr "Неможливо знайти ніякий пакунок через рег.вираз '%s'"
+msgstr "Не знайдено жоден пакунок, що відповідає шаблону ‘%s’"
 
 #: apt-pkg/cacheset.cc apt-private/private-show.cc
 #, c-format
@@ -399,26 +426,28 @@ msgstr "Не можу знайти пакунок %s"
 #: apt-pkg/cacheset.cc
 #, c-format
 msgid "Can't select versions from package '%s' as it is purely virtual"
-msgstr "Неможливо вибирати версії пакунку '%s', так як він є чисто віртуальним"
+msgstr ""
+"Неможливо вибрати версії з пакунку '%s', оскільки він є суто віртуальним"
 
 #: apt-pkg/cacheset.cc
 #, c-format
 msgid "Can't select newest version from package '%s' as it is purely virtual"
 msgstr ""
-"Неможливо вибрати найновішу версію пакунку '%s', так як він є чисто "
+"Неможливо вибрати найновішу версію пакунку '%s', оскільки він є суто "
 "віртуальним"
 
 #: apt-pkg/cacheset.cc
 #, c-format
 msgid "Can't select candidate version from package %s as it has no candidate"
-msgstr "Неможливо вибрати версію пакунку %s, так як він не має кандидатів"
+msgstr ""
+"Неможливо вибрати версію-кандидат з пакунку %s, оскільки він не має кандидата"
 
 #: apt-pkg/cacheset.cc
 #, c-format
 msgid "Can't select installed version from package %s as it is not installed"
 msgstr ""
-"Неможливо вибрати встановлену версію пакунку %s, так як такий пакунок не "
-"встановлено"
+"Неможливо вибрати встановлену версію з пакунку %s, оскільки він не "
+"встановлений"
 
 #: apt-pkg/cacheset.cc
 #, c-format
@@ -426,8 +455,8 @@ msgid ""
 "Can't select installed nor candidate version from package '%s' as it has "
 "neither of them"
 msgstr ""
-"Неможливо вибрати встановлений пакунок, або версію-кандидат пакунку '%s', "
-"так як вони відсутні"
+"Неможливо вибрати встановлену версію або версію-кандидат з пакунку '%s', "
+"оскільки він не містить жодної з них"
 
 #: apt-pkg/cacheset.cc
 #, c-format
@@ -441,33 +470,33 @@ msgstr "Версія '%s' для '%s' не знайдена"
 
 #: apt-pkg/cdrom.cc
 msgid "Unmounting CD-ROM...\n"
-msgstr "Демонтується CD-ROM...\n"
+msgstr "Відмонтування CD-ROM...\n"
 
 #: apt-pkg/cdrom.cc
 #, c-format
 msgid "Using CD-ROM mount point %s\n"
-msgstr "Використовується точка монтування CD-ROM: %s\n"
+msgstr "Використання точки монтування CD-ROM %s\n"
 
 #: apt-pkg/cdrom.cc
 msgid "Waiting for disc...\n"
-msgstr "Чекаю на диск...\n"
+msgstr "Очікування диску...\n"
 
 #: apt-pkg/cdrom.cc
 msgid "Mounting CD-ROM...\n"
-msgstr "Монтується CD-ROM...\n"
+msgstr "Монтування CD-ROM...\n"
 
 #: apt-pkg/cdrom.cc
 msgid "Identifying... "
-msgstr "Ідентифікація... "
+msgstr "Розпізнавання... "
 
 #: apt-pkg/cdrom.cc
 #, c-format
 msgid "Stored label: %s\n"
-msgstr "Записано мітку: %s\n"
+msgstr "Збережена мітка: %s\n"
 
 #: apt-pkg/cdrom.cc
 msgid "Scanning disc for index files...\n"
-msgstr "Сканується диск на вміст індексних файлів...\n"
+msgstr "Сканування диска на наявність індексних файлів...\n"
 
 #: apt-pkg/cdrom.cc
 #, c-format
@@ -475,7 +504,7 @@ msgid ""
 "Found %zu package indexes, %zu source indexes, %zu translation indexes and "
 "%zu signatures\n"
 msgstr ""
-"Знайдено %zu індексів пакунків, %zu індексів вихідних текстів, %zu індексів "
+"Знайдено %zu індексів пакунків, %zu індексів вихідних пакунків, %zu індексів "
 "перекладів і %zu підписів\n"
 
 #: apt-pkg/cdrom.cc
@@ -483,8 +512,8 @@ msgid ""
 "Unable to locate any package files, perhaps this is not a Debian Disc or the "
 "wrong architecture?"
 msgstr ""
-"Неможливо знайти ніякі файли пакунків, можливо, що це не диск з Debian, або "
-"невірна архітектура?"
+"Не вдається знайти жодних файлів пакунків, можливо, це не диск Debian або "
+"неправильна архітектура?"
 
 #: apt-pkg/cdrom.cc
 #, c-format
@@ -493,7 +522,7 @@ msgstr "Знайдено мітку: '%s'\n"
 
 #: apt-pkg/cdrom.cc
 msgid "That is not a valid name, try again.\n"
-msgstr "Не є вірною назвою, спробуйте ще.\n"
+msgstr "Це недійсне ім'я, спробуйте ще раз.\n"
 
 #: apt-pkg/cdrom.cc
 #, c-format
@@ -501,110 +530,113 @@ msgid ""
 "This disc is called: \n"
 "'%s'\n"
 msgstr ""
-"Цей диск зветься: \n"
+"Цей диск називається: \n"
 "'%s'\n"
 
 #: apt-pkg/cdrom.cc
 msgid "Copying package lists..."
-msgstr "Копіюються переліки пакунків..."
+msgstr "Копіювання списків пакунків..."
 
 #: apt-pkg/cdrom.cc
 msgid "Writing new source list\n"
-msgstr "Записується новий перелік вихідних текстів\n"
+msgstr "Запис нового списку джерел пакунків\n"
 
 #: apt-pkg/cdrom.cc
 msgid "Source list entries for this disc are:\n"
-msgstr "Перелік вихідних текстів для цього диска:\n"
+msgstr "Записи у списку джерел пакунків для цього диска:\n"
 
 #: apt-pkg/clean.cc
 #, c-format
 msgid "Unable to stat %s."
-msgstr "Неможливо прочитати атрибути %s."
+msgstr "Не вдається отримати інформацію про файл %s."
 
 #: apt-pkg/contrib/arfile.cc
 msgid "Invalid archive signature"
-msgstr "Невірний підпис архіву"
+msgstr "Недійсний підпис архіву"
 
 #: apt-pkg/contrib/arfile.cc
 msgid "Error reading archive member header"
-msgstr "Неможливо прочитати заголовок 'member' в архіві"
+msgstr "Помилка читання заголовка елемента архіву"
 
 #: apt-pkg/contrib/arfile.cc
-#, fuzzy
 msgid "Invalid archive member header"
-msgstr "Невірний заголовок 'member' в архіві"
+msgstr "Недійсний заголовок елемента архіву"
 
 #: apt-pkg/contrib/arfile.cc
 msgid "Archive is too short"
-msgstr "Архів занадто малий"
+msgstr "Архів занадто короткий"
 
 #: apt-pkg/contrib/arfile.cc
 msgid "Failed to read the archive headers"
-msgstr "Не вдалося прочитати заголовки в архіві"
+msgstr "Не вдалося прочитати заголовки архіву"
 
 #: apt-pkg/contrib/cdromutl.cc
 #, c-format
 msgid "Unable to stat the mount point %s"
-msgstr "Неможливо прочитати атрибути точки монтування %s"
+msgstr "Не вдалося визначити інформацію про точку монтування %s"
 
 #: apt-pkg/contrib/cdromutl.cc
 msgid "Failed to stat the cdrom"
-msgstr "Не вдалося прочитати атрибути cdrom"
+msgstr "Не вдалося отримати інформацію про cdrom"
 
 #: apt-pkg/contrib/cmndline.cc
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Command line option '%c' [from %s] is not understood in combination with the "
 "other options."
-msgstr "Невідомий параметр командного рядка '%c' [з %s]."
+msgstr ""
+"Параметр командного рядка '%c' [з %s] незрозумілий в поєднанні з іншими "
+"параметрами."
 
 #: apt-pkg/contrib/cmndline.cc
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Command line option %s is not understood in combination with the other "
 "options"
-msgstr "Незрозумілий параметр %s командного рядка"
+msgstr ""
+"Параметр командного рядка %s незрозумілий в поєднанні з іншими параметрами"
 
 #: apt-pkg/contrib/cmndline.cc
 #, c-format
 msgid "Command line option %s is not boolean"
-msgstr "Параметр %s командного рядка не є логічного типу 'boolean'"
+msgstr "Параметр командного рядка %s не має булевого значення (так/ні)"
 
 #: apt-pkg/contrib/cmndline.cc
 #, c-format
 msgid "Option %s requires an argument."
-msgstr "Параметр %s потребує аргумента."
+msgstr "Для параметра %s потрібен аргумент."
 
 #: apt-pkg/contrib/cmndline.cc
 #, c-format
 msgid "Option %s: Configuration item specification must have an =<val>."
 msgstr ""
-"Опція %s: Специфікація вимагає, щоб рядки у конфігурації мали вираз =<val>."
+"Параметр %s: у специфікації елемента конфігурації потрібно вказати значення "
+"у форматі =<val>."
 
 #: apt-pkg/contrib/cmndline.cc
 #, c-format
 msgid "Option %s requires an integer argument, not '%s'"
-msgstr "Параметр %s потребує цілочислений аргумент, але не '%s'"
+msgstr "Параметр %s вимагає цілочисельного аргументу, а не '%s'"
 
 #: apt-pkg/contrib/cmndline.cc
 #, c-format
 msgid "Option '%s' is too long"
-msgstr "Параметр '%s' є занадто довгим"
+msgstr "Параметр '%s' занадто довгий"
 
 #: apt-pkg/contrib/cmndline.cc
 #, c-format
 msgid "Sense %s is not understood, try true or false."
-msgstr "Незрозумілий вираз %s, спробуйте true чи false."
+msgstr "Сенс %s не зрозумілий, спробуйте true або false."
 
 #: apt-pkg/contrib/cmndline.cc
 #, c-format
 msgid "Invalid operation %s"
-msgstr "Невірна дія %s"
+msgstr "Недійсна операція %s"
 
 #: apt-pkg/contrib/configuration.cc
 #, c-format
 msgid "Unrecognized type abbreviation: '%c'"
-msgstr "Нерозпізнаваний тип абревіатури: '%c'"
+msgstr "Нерозпізнана абревіатура типу: '%c'"
 
 #: apt-pkg/contrib/configuration.cc
 #, c-format
@@ -614,24 +646,23 @@ msgstr "Синтаксична помилка %s:%u: Блок починаєть
 #: apt-pkg/contrib/configuration.cc
 #, c-format
 msgid "Syntax error %s:%u: Malformed tag"
-msgstr "Синтаксична помилка %s:%u: спотворений тег"
+msgstr "Синтаксична помилка %s:%u: Неправильно сформований тег"
 
 #: apt-pkg/contrib/configuration.cc
 #, c-format
 msgid "Syntax error %s:%u: Extra junk after value"
-msgstr "Синтаксична помилка %s:%u: зайві символи після величини"
+msgstr "Синтаксична помилка %s:%u: Неприпустимі символи після значення"
 
 #: apt-pkg/contrib/configuration.cc
 #, c-format
 msgid "Syntax error %s:%u: Directives can only be done at the top level"
 msgstr ""
-"Синтаксична помилка %s:%u: Директиви можуть бути виконані тільки на "
-"найвищому рівні"
+"Синтаксична помилка %s:%u: Директиви можна задавати лише на верхньому рівні"
 
 #: apt-pkg/contrib/configuration.cc
 #, c-format
 msgid "Syntax error %s:%u: Too many nested includes"
-msgstr "Синтаксична помилка %s:%u: Забагато вмонтованих (nested) включень"
+msgstr "Синтаксична помилка %s:%u: Занадто багато вкладених включень"
 
 #: apt-pkg/contrib/configuration.cc
 #, c-format
@@ -644,45 +675,44 @@ msgid "Syntax error %s:%u: Unsupported directive '%s'"
 msgstr "Синтаксична помилка %s:%u: Директива '%s' не підтримується"
 
 #: apt-pkg/contrib/configuration.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Syntax error %s:%u: clear directive requires an option tree as argument"
 msgstr ""
-"Синтаксична помилка %s:%u: 'clear directive' потребує дерево налаштувань як "
-"аргумент"
+"Синтаксична помилка %s:%u: директива clear потребує дерево опцій як аргумент"
 
 #: apt-pkg/contrib/configuration.cc
 #, c-format
 msgid "Syntax error %s:%u: Extra junk at end of file"
-msgstr "Синтаксична помилка %s:%u: Зайве сміття в кінці файла"
+msgstr "Синтаксична помилка %s:%u: Неприпустимі символи в кінці файлу"
 
 #. TRANSLATOR: This is a warning level displayed before the message
 #: apt-pkg/contrib/error.cc
 msgid "Error:"
-msgstr ""
+msgstr "Помилка:"
 
 #. TRANSLATOR: This is a warning level displayed before the message
 #: apt-pkg/contrib/error.cc
 msgid "Warning:"
-msgstr ""
+msgstr "Попередження:"
 
 #. TRANSLATOR: This is a warning level displayed before the message
 #: apt-pkg/contrib/error.cc
 msgid "Notice:"
-msgstr ""
+msgstr "Повідомлення:"
 
 #: apt-pkg/contrib/error.cc
 msgid "Audit:"
-msgstr ""
+msgstr "Аудит:"
 
 #. TRANSLATOR: This is a warning level displayed before the message
 #: apt-pkg/contrib/error.cc
 msgid "Debug:"
-msgstr ""
+msgstr "Налагодження:"
 
 #: apt-pkg/contrib/extracttar.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot find a configured compressor for '%s'"
-msgstr "Неможливо знайти аутентифікаційний запис для: %s"
+msgstr "Не вдалося знайти налаштований засіб стиснення для ‘%s’"
 
 #: apt-pkg/contrib/extracttar.cc
 msgid "Corrupted archive"
@@ -690,81 +720,82 @@ msgstr "Пошкоджений архів"
 
 #: apt-pkg/contrib/extracttar.cc
 msgid "Tar checksum failed, archive corrupted"
-msgstr "Контрольна сума tar архіва невірна, архів пошкоджений"
+msgstr "Контрольна сума tar недійсна, архів пошкоджено"
 
 #: apt-pkg/contrib/extracttar.cc
-#, fuzzy, c-format
-#| msgid "Unknown TAR header type %u, member %s"
+#, c-format
 msgid "Unknown TAR header type %u"
-msgstr "Невідомий тип заголовку TAR - %u, член %s"
+msgstr "Невідомий тип заголовка TAR %u"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Problem unlinking the file %s"
-msgstr "Проблема з роз'єднанням файла %s"
+msgstr "Проблема з від’єднанням файлу %s"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Not using locking for read only lock file %s"
 msgstr ""
-"Блокування не використовується, так як файл блокування %s доступний тільки "
-"для зчитування"
+"Блокування не використовується для файлу блокування %s, доступного лише для "
+"читання"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Could not open lock file %s"
-msgstr "Неможливо відкрити 'lock' файл %s"
+msgstr "Неможливо відкрити файл блокування %s"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Not using locking for nfs mounted lock file %s"
-msgstr ""
-"Блокування не використовується, так як файл блокування %s знаходиться на "
-"файловій системі nfs"
+msgstr "Блокування не використовується для файлу %s на NFS"
 
 #: apt-pkg/contrib/fileutl.cc
-#, fuzzy, c-format
-#| msgid "Could not get lock %s"
+#, c-format
 msgid "Could not get lock %s. It is held by process %d"
-msgstr "Неможливо отримати замок %s"
+msgstr "Не вдалося отримати блокування %s. Воно утримується процесом %d"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Could not get lock %s. It is held by process %d (%s)"
-msgstr ""
+msgstr "Не вдалося отримати блокування %s. Воно утримується процесом %d (%s)"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Could not get lock %s"
-msgstr "Неможливо отримати замок %s"
+msgstr "Не вдалося отримати файл блокування %s"
 
 #: apt-pkg/contrib/fileutl.cc
 msgid ""
 "Be aware that removing the lock file is not a solution and may break your "
 "system."
 msgstr ""
+"Майте на увазі, що видалення файлу блокування не є рішенням і може призвести "
+"до пошкодження вашої системи."
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "List of files can't be created as '%s' is not a directory"
-msgstr "Неможливо створити перелік файлів, так як '%s' не є директорією"
+msgstr "Список файлів неможливо створити, оскільки '%s' не є каталогом"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Ignoring '%s' in directory '%s' as it is not a regular file"
-msgstr "Ігнорується '%s' у директорії '%s', так як не є звичайним файлом"
+msgstr "Ігнорування '%s' у каталозі '%s', оскільки це не звичайний файл"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Ignoring file '%s' in directory '%s' as it has no filename extension"
-msgstr "Ігнорується файл '%s' у директорії '%s', так як він не має розширення"
+msgstr ""
+"Ігнорування файлу '%s' у каталозі '%s', оскільки він не має розширення імені "
+"файлу"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid ""
 "Ignoring file '%s' in directory '%s' as it has an invalid filename extension"
 msgstr ""
-"Ігнорується файл '%s' у директорії '%s', так як він має невірне розширення"
+"Ігнорування файлу '%s' у каталозі '%s' оскільки він має недійсне розширення "
+"імені файлу"
 
 #: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc apt-pkg/deb/debsystem.cc
 #: cmdline/apt-dump-solver.cc
@@ -775,7 +806,7 @@ msgstr "Очікував на %s, але його там не було"
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Sub-process %s received a segmentation fault."
-msgstr "Підпроцес %s отримав 'segmentation fault' (фатальна помилка)."
+msgstr "Підпроцес %s отримав помилку сегментації."
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
@@ -791,11 +822,11 @@ msgstr "Підпроцес %s повернув код помилки (%u)"
 #: apt-pkg/contrib/fileutl.cc apt-pkg/contrib/gpgv.cc
 #, c-format
 msgid "Sub-process %s exited unexpectedly"
-msgstr "Підпроцес %s раптово завершився"
+msgstr "Підпроцес %s несподівано завершився"
 
 #: apt-pkg/contrib/fileutl.cc
 msgid "Read error"
-msgstr "Помилка зчитування"
+msgstr "Помилка читання"
 
 #: apt-pkg/contrib/fileutl.cc
 msgid "Write error"
@@ -804,77 +835,77 @@ msgstr "Помилка запису"
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Problem closing the gzip file %s"
-msgstr "Проблема з закриттям gzip файла %s"
+msgstr "Проблема з закриттям gzip-файлу %s"
 
 #: apt-pkg/contrib/fileutl.cc
 msgid "Unexpected end of file"
-msgstr ""
+msgstr "Неочікуваний кінець файлу"
 
 #: apt-pkg/contrib/fileutl.cc
 msgid "Failed to create subprocess IPC"
-msgstr "Не вдалося створити IPC з породженим процесом"
+msgstr "Не вдалося створити підпроцес IPC"
 
 #: apt-pkg/contrib/fileutl.cc
 msgid "Failed to exec compressor "
-msgstr "Не вдалося виконати компресор "
+msgstr "Не вдалося запустити засіб стиснення "
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Could not open file %s"
-msgstr "Неможливо відкрити файл %s"
+msgstr "Не вдалось відкрити файл %s"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Could not open file descriptor %d"
-msgstr "Неможливо відкрити файловий дескриптор %d"
+msgstr "Не вдалось відкрити файловий дескриптор %d"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "read, still have %llu to read but none left"
-msgstr "зчитування, повинен зчитати ще %llu байт, але нічого більше нема"
+msgstr "прочитано, ще потрібно прочитати %llu, але нічого не залишилося"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "write, still have %llu to write but couldn't"
-msgstr "записування, повинен був записати ще %llu байт, але не вдалося"
+msgstr "запис, ще маю записати %llu, але не можу"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Problem closing the file %s"
-msgstr "Проблема з закриттям файла %s"
+msgstr "Проблема із закриттям файлу %s"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Problem renaming the file %s to %s"
-msgstr "Проблема з перейменуванням файла %s на %s"
+msgstr "Проблема з перейменуванням файлу %s на %s"
 
 #: apt-pkg/contrib/fileutl.cc
 msgid "Problem syncing the file"
-msgstr "Проблема з синхронізацією файла"
+msgstr "Проблема з синхронізацією файлу"
 
 #: apt-pkg/contrib/fileutl.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Unable to mkstemp %s"
-msgstr "Неможливо прочитати атрибути %s"
+msgstr "Не вдалося виконати mkstemp для %s"
 
 #: apt-pkg/contrib/fileutl.cc
 #, c-format
 msgid "Unable to write to %s"
-msgstr "Неможливо записати в %s"
+msgstr "Не вдалось записати до %s"
 
 #: apt-pkg/contrib/mmap.cc
 msgid "Can't mmap an empty file"
-msgstr "Неможливо відобразити в пам'яті (mmap) пустий файл"
+msgstr "Неможливо виконати mmap для порожнього файлу"
 
 #: apt-pkg/contrib/mmap.cc
 #, c-format
 msgid "Couldn't make mmap of %llu bytes"
-msgstr "Неможливо зробити mmap для %llu байт"
+msgstr "Неможливо виконати mmap для %llu байтів"
 
 #: apt-pkg/contrib/mmap.cc
 #, c-format
 msgid "Couldn't duplicate file descriptor %i"
-msgstr "Неможливо створити копію файлового дескриптора %i"
+msgstr "Не вдалось створити копію файлового дескриптора %i"
 
 #: apt-pkg/contrib/mmap.cc
 msgid "Unable to close mmap"
@@ -887,19 +918,19 @@ msgstr "Не вдалося синхронізувати mmap"
 #: apt-pkg/contrib/mmap.cc
 #, c-format
 msgid "Couldn't make mmap of %lu bytes"
-msgstr "Неможливо відобразити в пам'яті %lu байт"
+msgstr "Неможливо виконати mmap для %lu байтів"
 
 #: apt-pkg/contrib/mmap.cc
 msgid "Failed to truncate file"
-msgstr "Не вдалося обрізати файл"
+msgstr "Не вдалося скоротити файл"
 
 #: apt-pkg/contrib/mmap.cc
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Dynamic MMap ran out of room. Please increase the size of APT::Cache-Start. "
 "Current value: %lu. (man 5 apt.conf)"
 msgstr ""
-"Динамічний MMap використав усе місце. Будь-ласка, збільшіть розмір "
+"Динамічний MMap не має вільного місця. Будь ласка, збільште розмір "
 "APT::Cache-Start. Поточне значення: %lu. (man 5 apt.conf)"
 
 #: apt-pkg/contrib/mmap.cc
@@ -908,13 +939,13 @@ msgid ""
 "Unable to increase the size of the MMap as the limit of %lu bytes is already "
 "reached."
 msgstr ""
-"Неможливо збільшити розмір MMap, так як обмеження в %lu байт вже досягнуто."
+"Не вдалося збільшити розмір MMap, оскільки ліміт у %lu байтів вже досягнуто."
 
 #: apt-pkg/contrib/mmap.cc
 msgid ""
 "Unable to increase size of the MMap as automatic growing is disabled by user."
 msgstr ""
-"Неможливо збільшити розмір MMap, так як автоматичне збільшення вимкнено "
+"Не вдалося збільшити розмір MMap, оскільки автоматичне збільшення вимкнено "
 "користувачем."
 
 #: apt-pkg/contrib/netrc.cc
@@ -923,6 +954,8 @@ msgid ""
 "%s: Credentials for %s match, but the protocol is not encrypted. Annotate "
 "with %s:// to use."
 msgstr ""
+"%s: Облікові дані для %s збігаються, але протокол не зашифровано. Додайте "
+"префікс %s:// для використання."
 
 #: apt-pkg/contrib/progress.cc
 #, c-format
@@ -936,22 +969,22 @@ msgstr "%c%s... Виконано"
 
 #: apt-pkg/contrib/progress.cc
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #: apt-pkg/contrib/progress.cc
-#, fuzzy, c-format
+#, c-format
 msgid "%c%s... %llu/%llus"
-msgstr "%c%s... Виконано"
+msgstr "%c%s... %llu/%llus"
 
 #: apt-pkg/contrib/progress.cc
-#, fuzzy, c-format
+#, c-format
 msgid "%c%s... %llus"
-msgstr "%c%s... Виконано"
+msgstr "%c%s... %llus"
 
 #: apt-pkg/contrib/progress.cc
-#, fuzzy, c-format
+#, c-format
 msgid "%c%s... %u%%"
-msgstr "%c%s... Виконано"
+msgstr "%c%s... %u%%"
 
 #. TRANSLATOR: d means days, h means hours, min means minutes, s means seconds
 #: apt-pkg/contrib/strutl.cc
@@ -985,22 +1018,21 @@ msgstr "Вибір %s не знайдено"
 #: apt-pkg/deb/debfile.cc
 #, c-format
 msgid "This is not a valid DEB archive, missing '%s' member"
-msgstr "Невірний DEB архів, відсутній член '%s'"
+msgstr "Невірний DEB архів, відсутній елемент '%s'"
 
 #: apt-pkg/deb/debfile.cc
 #, c-format
 msgid "Internal error, could not locate member %s"
-msgstr "Внутрішня помилка, не можу знайти складову частину %s"
+msgstr "Внутрішня помилка, не можу знайти елемент %s"
 
 #: apt-pkg/deb/debfile.cc
 msgid "Unparsable control file"
-msgstr "Контрольний файл не можливо обробити"
+msgstr "Нерозбірливий контрольний файл"
 
 #: apt-pkg/deb/debindexfile.cc
-#, fuzzy, c-format
-#| msgid "Could not get lock %s"
+#, c-format
 msgid "Could not read meta data from %s"
-msgstr "Неможливо отримати замок %s"
+msgstr "Не вдалося прочитати метадані з %s"
 
 #. TRANSLATOR: an identifier like Packages; Releasefile key indicating
 #. a file like main/binary-amd64/Packages; another identifier like Contents;
@@ -1008,7 +1040,7 @@ msgstr "Неможливо отримати замок %s"
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "Target %s wants to acquire the same file (%s) as %s from source %s"
-msgstr ""
+msgstr "Ціль %s хоче отримати той самий файл (%s), що й %s, з джерела %s"
 
 #. TRANSLATOR: an identifier like Packages; Releasefile key indicating
 #. a file like main/binary-amd64/Packages; filename and linenumber of
@@ -1016,22 +1048,22 @@ msgstr ""
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "Target %s (%s) is configured multiple times in %s and %s"
-msgstr ""
+msgstr "Ціль %s (%s) налаштовано кілька разів у %s та %s"
 
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "Unable to parse Release file %s"
-msgstr "Неможливо проаналізувати 'Release' файл %s"
+msgstr "Не вдалось проаналізувати Release файл %s"
 
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "No sections in Release file %s"
-msgstr "Немає секцій у 'Release' файлі %s"
+msgstr "Немає секцій у Release файлі %s"
 
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "No Hash entry in Release file %s"
-msgstr "Немає запису 'Hash' у 'Release' файлі %s"
+msgstr "Немає запису хешу в Release файлі %s"
 
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
@@ -1039,27 +1071,31 @@ msgid ""
 "No Hash entry in Release file %s which is considered strong enough for "
 "security purposes"
 msgstr ""
+"Немає запису хешу у Release файлі %s, який вважається достатньо надійним з "
+"міркувань безпеки"
 
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "Invalid '%s' entry in Release file %s"
-msgstr "Невірний запис '%s' у 'Release' файлі %s"
+msgstr "Невірний запис '%s' у Release файлі %s"
 
 #. TRANSLATOR: The first is an option name from sources.list manpage, the other two URI and Suite
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "Conflicting values set for option %s regarding source %s %s"
-msgstr ""
+msgstr "Конфліктуючі значення, встановлені для опції %s стосовно джерела %s %s"
 
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "Invalid value set for option %s regarding source %s %s (%s)"
-msgstr ""
+msgstr "Недійсне значення встановлено для опції %s стосовно джерела %s %s (%s)"
 
 #: apt-pkg/deb/debmetaindex.cc
 #, c-format
 msgid "Conflicting values set for option %s regarding source %s %s: %s != %s"
 msgstr ""
+"Конфліктуючі значення, встановлені для опції %s стосовно джерела %s %s: %s !"
+"= %s"
 
 #: apt-pkg/deb/debrecords.cc apt-pkg/tagfile.cc
 #, c-format
@@ -1067,27 +1103,22 @@ msgid "Unable to parse package file %s (%d)"
 msgstr "Неможливо проаналізувати файл пакунку %s (%d)"
 
 #: apt-pkg/deb/debsystem.cc
-#, fuzzy, c-format
-#| msgid "Waiting for headers"
+#, c-format
 msgid "Waiting for cache lock: %s"
-msgstr "Очікування на заголовки"
+msgstr "Очікування блокування кешу: %s"
 
 #: apt-pkg/deb/debsystem.cc
-#, fuzzy, c-format
-#| msgid ""
-#| "Unable to lock the administration directory (%s), is another process "
-#| "using it?"
+#, c-format
 msgid ""
 "Unable to acquire the dpkg frontend lock (%s), is another process using it?"
 msgstr ""
-"Неможливо заблокувати адміністративну директорію (%s), може її використовує "
-"інший процес?"
+"Не вдалося отримати блокування інтерфейсу dpkg (%s), можливо його "
+"використовує інший процес?"
 
 #: apt-pkg/deb/debsystem.cc
-#, fuzzy, c-format
-#| msgid "Unable to lock the administration directory (%s), are you root?"
+#, c-format
 msgid "Unable to acquire the dpkg frontend lock (%s), are you root?"
-msgstr "Неможливо заблокувати адміністративну директорію (%s), ви root?"
+msgstr "Не вдалося отримати блокування інтерфейсу dpkg (%s), ви root?"
 
 #. TRANSLATORS: the %s contains the recovery command, usually
 #. dpkg --configure -a
@@ -1096,7 +1127,7 @@ msgstr "Неможливо заблокувати адміністративну
 msgid ""
 "dpkg was interrupted, you must manually run '%s' to correct the problem. "
 msgstr ""
-"dpkg було перервано, ви повинні вручну запустити '%s' аби виправити "
+"dpkg перервав роботу, вам потрібно вручну запустити '%s', щоб виправити "
 "проблему. "
 
 #: apt-pkg/deb/debsystem.cc
@@ -1105,13 +1136,13 @@ msgid ""
 "Unable to lock the administration directory (%s), is another process using "
 "it?"
 msgstr ""
-"Неможливо заблокувати адміністративну директорію (%s), може її використовує "
+"Не вдається заблокувати каталог адміністрування (%s), чи використовує його "
 "інший процес?"
 
 #: apt-pkg/deb/debsystem.cc
 #, c-format
 msgid "Unable to lock the administration directory (%s), are you root?"
-msgstr "Неможливо заблокувати адміністративну директорію (%s), ви root?"
+msgstr "Не вдається заблокувати каталог адміністрування (%s), ви root?"
 
 #: apt-pkg/deb/debsystem.cc
 msgid "Not locked"
@@ -1122,6 +1153,8 @@ msgid ""
 "The dpkg executable set in Dir::Bin::dpkg is missing, falling back to using "
 "default dpkg."
 msgstr ""
+"Виконуваний файл dpkg, заданий у Dir::Bin::dpkg, відсутній; використовується "
+"стандартний dpkg."
 
 #. we don't care for the difference
 #: apt-pkg/deb/dpkgpm.cc
@@ -1132,7 +1165,7 @@ msgstr "Підготовка %s"
 #: apt-pkg/deb/dpkgpm.cc
 #, c-format
 msgid "Preparing to configure %s"
-msgstr "Підготовка до конфігурації %s"
+msgstr "Підготовка до налаштування %s"
 
 #: apt-pkg/deb/dpkgpm.cc
 #, c-format
@@ -1147,12 +1180,12 @@ msgstr "Підготовка до повного видалення %s"
 #: apt-pkg/deb/dpkgpm.cc
 #, c-format
 msgid "Noting disappearance of %s"
-msgstr "Взято до відома зникнення %s"
+msgstr "Зафіксовано зникнення %s"
 
 #: apt-pkg/deb/dpkgpm.cc
 #, c-format
 msgid "Running post-installation trigger %s"
-msgstr "Виконується післяустановочний ініціатор %s"
+msgstr "Виконується тригер після встановлення %s"
 
 #: apt-pkg/deb/dpkgpm.cc
 #, c-format
@@ -1168,12 +1201,12 @@ msgstr "Налаштовується %s"
 #: apt-pkg/deb/dpkgpm.cc
 #, c-format
 msgid "Directory '%s' missing"
-msgstr "Директорія '%s' відсутня"
+msgstr "Каталог '%s' відсутній"
 
 #: apt-pkg/deb/dpkgpm.cc apt-pkg/edsp.cc
 #, c-format
 msgid "Could not open file '%s'"
-msgstr "Неможливо відкрити файл '%s'"
+msgstr "Не вдалось відкрити файл '%s'"
 
 #: apt-pkg/deb/dpkgpm.cc
 #, c-format
@@ -1201,68 +1234,65 @@ msgid "Completely removed %s"
 msgstr "Повністю видалено %s"
 
 #: apt-pkg/deb/dpkgpm.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Can not write log (%s)"
-msgstr "Неможливо записати в %s"
+msgstr "Не вдається записати журнал (%s)"
 
 #: apt-pkg/deb/dpkgpm.cc
 msgid "Is /dev/pts mounted?"
-msgstr ""
+msgstr "Чи змонтовано /dev/pts?"
 
 #: apt-pkg/deb/dpkgpm.cc
 msgid "Operation was interrupted before it could finish"
-msgstr "Операцію було перервано до того, як вона мала завершитися"
+msgstr "Операцію перервали до її завершення"
 
 #: apt-pkg/deb/dpkgpm.cc
 msgid "No apport report written because MaxReports is reached already"
-msgstr ""
-"Звіт apport не був записаний, тому що параметр MaxReports вже досягнув "
-"максимальної величини"
+msgstr "Звіт apport не створено, оскільки вже досягнуто межу MaxReports"
 
 #. check if its not a follow up error
 #: apt-pkg/deb/dpkgpm.cc
 msgid "dependency problems - leaving unconfigured"
-msgstr "проблеми з залежностями - залишено неналаштованим"
+msgstr "проблеми залежностей - залишаємо неналаштованим"
 
 #: apt-pkg/deb/dpkgpm.cc
 msgid ""
 "No apport report written because the error message indicates its a followup "
 "error from a previous failure."
 msgstr ""
-"Звіт apport не був записаний, тому що повідомлення про помилку вказує на те, "
-"що ця помилка є наслідком попередньої невдачі."
+"Звіт apport не написано, оскільки повідомлення про помилку вказує на те, що "
+"це помилка, що сталася після попередньої невдачі."
 
 #: apt-pkg/deb/dpkgpm.cc
 msgid ""
 "No apport report written because the error message indicates a disk full "
 "error"
 msgstr ""
-"Звіт apport не був записаний, тому що повідомлення про помилку вказує на "
-"відсутність вільного місця на диску"
+"Звіт apport не написано, оскільки повідомлення про помилку вказує на помилку "
+"переповнення диска"
 
 #: apt-pkg/deb/dpkgpm.cc
 msgid ""
 "No apport report written because the error message indicates a out of memory "
 "error"
 msgstr ""
-"Звіт apport не був записаний, тому що повідомлення про помилку вказує на "
-"відсутність вільного місця у пам'яті"
+"Звіт apport не написано, оскільки повідомлення про помилку вказує на брак "
+"пам'яті"
 
 #: apt-pkg/deb/dpkgpm.cc
-#, fuzzy
 msgid ""
 "No apport report written because the error message indicates an issue on the "
 "local system"
 msgstr ""
-"Звіт apport не був записаний, тому що повідомлення про помилку вказує на "
-"відсутність вільного місця на диску"
+"Звіт apport не написано, оскільки повідомлення про помилку вказує на "
+"проблему в локальній системі"
 
 #: apt-pkg/deb/dpkgpm.cc
 msgid ""
 "No apport report written because the error message indicates a dpkg I/O error"
 msgstr ""
-"Звіт apport не був записаний, тому що повідомлення про помилку вказує на "
-"помилку В/В (I/O) у dpkg"
+"Звіт apport не написано, оскільки повідомлення про помилку вказує на помилку "
+"вводу/виводу dpkg"
 
 #: apt-pkg/depcache.cc
 msgid "Building dependency tree"
@@ -1288,7 +1318,7 @@ msgstr "Не вдалося відкрити StateFile %s"
 #: apt-pkg/depcache.cc
 #, c-format
 msgid "Failed to write temporary StateFile %s"
-msgstr "Не вдалося записати до тимчасового StateFile файла %s"
+msgstr "Не вдалося записати тимчасовий StateFile %s"
 
 #: apt-pkg/dirstream.cc
 #, c-format
@@ -1301,91 +1331,77 @@ msgid "Failed to close file %s"
 msgstr "Не вдалося закрити файл %s"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "Send scenario to solver"
-msgstr "Відправити сценарій розв'язувачу"
+msgstr "Надсилання сценарію розв’язувачу"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "Send request to solver"
-msgstr "Відправити запит розв'язувачу"
+msgstr "Надсилання запиту розв’язувачу"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "Prepare for receiving solution"
-msgstr "Пригодуватися до отримання розв'язку"
+msgstr "Підготовка до отримання розв’язання"
 
 #: apt-pkg/edsp.cc
 msgid "External solver failed without a proper error message"
 msgstr ""
-"Зовнішній розв'язувач завершився невдало без відповідного повідомлення про "
+"Зовнішній розв'язувач завершився збоєм без коректного повідомлення про "
 "помилку"
 
 #: apt-pkg/edsp.cc apt-pkg/upgrade.cc
 msgid "Calculating upgrade"
-msgstr "Обчислення оновлень"
+msgstr "Підрахунок оновлень"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
-#| msgid "Total dependencies: "
 msgid "Solving dependencies"
-msgstr "Всього залежностей: "
+msgstr "Вирішення залежностей"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "Execute external solver"
-msgstr "Виконати зовнішній розв'язувач"
+msgstr "Запустити зовнішній розв'язувач"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "Execute external planner"
-msgstr "Виконати зовнішній розв'язувач"
+msgstr "Запустити зовнішній планувальник"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "Send request to planner"
-msgstr "Відправити запит розв'язувачу"
+msgstr "Надіслати запит планувальнику"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "Send scenario to planner"
-msgstr "Відправити сценарій розв'язувачу"
+msgstr "Надіслати сценарій планувальнику"
 
 #: apt-pkg/edsp.cc
-#, fuzzy
 msgid "External planner failed without a proper error message"
 msgstr ""
-"Зовнішній розв'язувач завершився невдало без відповідного повідомлення про "
+"Зовнішній планувальник завершився збоєм без коректного повідомлення про "
 "помилку"
 
 #: apt-pkg/history.cc
 #, c-format
 msgid "Unknown flag: %s"
-msgstr ""
+msgstr "Невідомий прапорець: %s"
 
 #: apt-pkg/history.cc
-#, fuzzy, c-format
-#| msgid "Can not read mirror file '%s'"
+#, c-format
 msgid "Cannot find history files: %s"
-msgstr "Неможливо прочитати файл дзеркала '%s'"
+msgstr "Не вдалося знайти файли історії: %s"
 
 #: apt-pkg/history.cc
-#, fuzzy, c-format
-#| msgid "Could not open file %s"
+#, c-format
 msgid "Could not open file: %s"
-msgstr "Неможливо відкрити файл %s"
+msgstr "Не вдалося відкрити файл: %s"
 
 #: apt-pkg/history.cc
-#, fuzzy, c-format
-#| msgid "Could not open file %s"
+#, c-format
 msgid "Could not parse file: %s"
-msgstr "Неможливо відкрити файл %s"
+msgstr "Не вдалося проаналізувати файл: %s"
 
 #: apt-pkg/history.cc
-#, fuzzy, c-format
-#| msgid "Could not open file %s"
+#, c-format
 msgid "Could not close file: %s"
-msgstr "Неможливо відкрити файл %s"
+msgstr "Не вдалося закрити файл: %s"
 
 #: apt-pkg/indexcopy.cc
 #, c-format
@@ -1400,7 +1416,7 @@ msgstr "Записано %i записів з %i відсутніми файла
 #: apt-pkg/indexcopy.cc
 #, c-format
 msgid "Wrote %i records with %i mismatched files\n"
-msgstr "Записано %i записів з %i невідповідними файлам\n"
+msgstr "Записано %i записів з %i невідповідними файлами\n"
 
 #: apt-pkg/indexcopy.cc
 #, c-format
@@ -1410,7 +1426,7 @@ msgstr "Записано %i записів з %i відсутніми і %i не
 #: apt-pkg/indexcopy.cc
 #, c-format
 msgid "Can't find authentication record for: %s"
-msgstr "Неможливо знайти аутентифікаційний запис для: %s"
+msgstr "Неможливо знайти запис автентифікації для: %s"
 
 #: apt-pkg/indexcopy.cc
 #, c-format
@@ -1424,12 +1440,12 @@ msgstr "Система пакування '%s' не підтримується"
 
 #: apt-pkg/init.cc
 msgid "Unable to determine a suitable packaging system type"
-msgstr "Неможливо визначити тип необхідної системи пакування"
+msgstr "Неможливо визначити відповідний тип системи пакування"
 
 #: apt-pkg/install-progress.cc
 #, c-format
 msgid "Progress: [%3li%%]"
-msgstr ""
+msgstr "Хід виконання: [%3li%%]"
 
 #. send status information that we are about to fork dpkg
 #: apt-pkg/install-progress.cc
@@ -1442,13 +1458,14 @@ msgid ""
 "Could not perform immediate configuration on '%s'. Please see man 5 apt.conf "
 "under APT::Immediate-Configure for details. (%d)"
 msgstr ""
-"Неможливо прямо налаштувати конфігурацію на '%s'. Будь-ласка, дивіться man 5 "
-"apt.conf, нижче APT::Immediate-Configure для деталей. (%d)"
+"Не вдалося виконати негайне налаштування '%s'. Будь ласка, дивіться man 5 "
+"apt.conf у розділі APT::Immediate-Configure для отримання детальної "
+"інформації. (%d)"
 
 #: apt-pkg/packagemanager.cc
 #, c-format
 msgid "Could not configure '%s'. "
-msgstr "Неможливо налаштувати '%s'."
+msgstr "Не вдалось налаштувати '%s'. "
 
 #: apt-pkg/packagemanager.cc
 #, c-format
@@ -1457,133 +1474,133 @@ msgid ""
 "package %s due to a Conflicts/Pre-Depends loop. This is often bad, but if "
 "you really want to do it, activate the APT::Force-LoopBreak option."
 msgstr ""
-"Для виконання даного встановлення потрібне тимчасове видалення важливого "
-"пакунку %s через петлеві конфлікти/пре-залежності (Pre-Depends loop). Це "
-"погано, але якщо Ви дійсно бажаєте зробити це, активуйте параметр APT::Force-"
+"Цей сеанс інсталяції потребуватиме тимчасового вилучення критично "
+"необхідного пакунка %s через цикл у полях Conflicts/Pre‑Depends. Це зазвичай "
+"погано, але якщо ви справді хочете це зробити, активуйте параметр APT::Force-"
 "LoopBreak."
 
 #: apt-pkg/pkgcache.cc
 msgid "Empty package cache"
-msgstr "Кеш пакунків пустий"
+msgstr "Очищення кешу пакунків"
 
 #: apt-pkg/pkgcache.cc
 msgid "The package cache file is corrupted"
-msgstr "Файл кешу пакунків пошкоджений"
+msgstr "Файл кешу пакунка пошкоджений"
 
 #: apt-pkg/pkgcache.cc
 msgid "The package cache file is an incompatible version"
-msgstr "Файл кешу пакунків має несумісну версію"
+msgstr "Файл кешу пакунка несумісної версії"
 
 #: apt-pkg/pkgcache.cc
 #, c-format
 msgid "This APT does not support the versioning system '%s'"
-msgstr "Цей APT не підтримує систему призначення версій '%s'"
+msgstr "Цей APT не підтримує систему версіонування ‘%s’"
 
 #: apt-pkg/pkgcache.cc
-#, fuzzy, c-format
+#, c-format
 msgid "The package cache was built for different architectures: %s vs %s"
-msgstr "Кеш пакунків був побудований для іншої архітектури"
+msgstr "Кеш пакунків було створено для різних архітектур: %s проти %s"
 
 #: apt-pkg/pkgcache.cc
-#, fuzzy
 msgid "The package cache file is corrupted, it has the wrong hash"
-msgstr "Файл кешу пакунків пошкоджений, занадто малий"
+msgstr "Файл кешу пакунка пошкоджений, він має неправильний хеш"
 
 #: apt-pkg/pkgcache.cc
 msgid "Depends"
-msgstr "Залежності (Depends)"
+msgstr "Depends (Залежності)"
 
 #: apt-pkg/pkgcache.cc
 msgid "PreDepends"
-msgstr "Пре-Залежності (PreDepends)"
+msgstr "PreDepends (Попередні залежності)"
 
 #: apt-pkg/pkgcache.cc
 msgid "Suggests"
-msgstr "Пропонує (Suggests)"
+msgstr "Suggests (Пропозиції)"
 
 #: apt-pkg/pkgcache.cc
 msgid "Conflicts"
-msgstr "Конфлікти (Conflicts)"
+msgstr "Conflicts (Конфлікти)"
 
 #: apt-pkg/pkgcache.cc
 msgid "Recommends"
-msgstr "Рекомендує (Recommends)"
+msgstr "Recommends (Рекомендації)"
 
 #: apt-pkg/pkgcache.cc
 msgid "Replaces"
-msgstr "Заміняє (Replaces)"
+msgstr "Replaces (Замінює)"
 
 #: apt-pkg/pkgcache.cc
 msgid "Breaks"
-msgstr "Ламає (Breaks)"
+msgstr "Breaks (Порушує)"
 
 #: apt-pkg/pkgcache.cc
 msgid "Enhances"
-msgstr "Покращує (Enhances)"
+msgstr "Enhances (Розширює)"
 
 #: apt-pkg/pkgcache.cc
 msgid "Obsoletes"
-msgstr "Застарілі (Obsoletes)"
+msgstr "Obsoletes (Застарілий)"
 
 #: apt-pkg/pkgcache.cc
 msgid "important"
-msgstr "важливі (important)"
+msgstr "важливий"
 
 #: apt-pkg/pkgcache.cc
 msgid "required"
-msgstr "необхідні (required)"
+msgstr "обов’язковий"
 
 #: apt-pkg/pkgcache.cc
 msgid "standard"
-msgstr "стандартні (standard)"
+msgstr "стандартний"
 
 #: apt-pkg/pkgcache.cc
 msgid "extra"
-msgstr "додаткові (extra)"
+msgstr "додатковий"
 
 #: apt-pkg/pkgcache.cc
 msgid "optional"
-msgstr "необов'язкові (optional)"
+msgstr "необов’язковий"
 
 #: apt-pkg/pkgcachegen.cc
 msgid "Cache has an incompatible versioning system"
-msgstr "Кеш має несумісну систему призначення версій"
+msgstr "Кеш має несумісну систему версіонування"
 
 #. TRANSLATOR: The first placeholder is a package name,
 #. the other two should be copied verbatim as they include debug info
 #: apt-pkg/pkgcachegen.cc
 #, c-format
 msgid "Error occurred while processing %s (%s%d)"
-msgstr "Виникла помилка під час обробки %s (%s%d)"
+msgstr "Під час обробки %s (%s%d) сталася помилка"
 
 #: apt-pkg/pkgcachegen.cc
 msgid "Wow, you exceeded the number of package names this APT is capable of."
-msgstr "Ого! Ви перевищили кількість імен пакунків, які APT може обробити."
+msgstr ""
+"Ого, ви перевищили кількість імен пакунків, які здатний обробляти цей APT."
 
 #: apt-pkg/pkgcachegen.cc
 msgid "Wow, you exceeded the number of versions this APT is capable of."
-msgstr "Ого! Ви перевищили кількість версій, які APT може обробити."
+msgstr "Ого, ви перевищили кількість версій, які здатний обробити цей APT."
 
 #: apt-pkg/pkgcachegen.cc
 msgid "Wow, you exceeded the number of descriptions this APT is capable of."
-msgstr "Ого! Ви перевищили кількість описів, які APT може обробити."
+msgstr "Ого, ви перевищили кількість описів, які може обробити цей APT."
 
 #: apt-pkg/pkgcachegen.cc
 msgid "Wow, you exceeded the number of dependencies this APT is capable of."
-msgstr "Ого! Ви перевищили кількість залежностей, які APT може обробити."
+msgstr "Ого, ви перевищили кількість залежностей, які може обробити цей APT."
 
 #: apt-pkg/pkgcachegen.cc
 msgid "Reading package lists"
-msgstr "Зчитування переліків пакунків"
+msgstr "Читання переліків пакунків"
 
 #: apt-pkg/pkgcachegen.cc
 msgid "IO Error saving source cache"
-msgstr "Помилка IO під час збереження кешу вихідних текстів"
+msgstr "Помилка вводу-виводу під час збереження кешу джерела"
 
 #: apt-pkg/pkgrecords.cc
 #, c-format
 msgid "Index file type '%s' is not supported"
-msgstr "Тип '%s' індексного файлу не підтримується"
+msgstr "Тип індексного файлу '%s' не підтримується"
 
 #: apt-pkg/policy.cc
 #, c-format
@@ -1591,83 +1608,85 @@ msgid ""
 "The value '%s' is invalid for APT::Default-Release as such a release is not "
 "available in the sources"
 msgstr ""
-"Невірне значення '%s' для APT::Default-Release, так як такий випуск не є "
-"доступним у вихідних кодах"
+"Значення ‘%s’ є некоректним для APT::Default-Release, оскільки такого релізу "
+"немає у джерелах пакунків"
 
 #: apt-pkg/policy.cc
 #, c-format
 msgid "Invalid record in the preferences file %s, no Package header"
-msgstr "Невірний запис у файлі налаштувань %s, відсутній заголовок Package"
+msgstr "Недійсний запис у файлі налаштувань %s, відсутній заголовок Package"
 
 #: apt-pkg/policy.cc
 #, c-format
 msgid "Did not understand pin type %s"
-msgstr "Не зрозумів тип %s для фіксатора пакунків (pin)"
+msgstr "Не вдалося розпізнати тип закріплення (pin) %s"
 
 #: apt-pkg/policy.cc
 #, c-format
 msgid ""
 "%s: The special 'Pin-Priority: %s' can only be used for 'Package: *' records"
 msgstr ""
+"%s: Спеціальне значення ‘Pin-Priority: %s’ дозволено лише для записів із "
+"‘Package: *’"
 
 #: apt-pkg/policy.cc
 #, c-format
 msgid "%s: Value %s is outside the range of valid pin priorities (%d to %d)"
 msgstr ""
+"%s: Значення %s поза межами допустимого діапазону пріоритетів закріплення "
+"(pin) (%d – %d)"
 
 #: apt-pkg/policy.cc
 msgid "No priority (or zero) specified for pin"
-msgstr "Не встановлено пріоритету (або стоїть 0) для фіксатора пакунків (pin)"
+msgstr "Для закріплення (pin) не вказано пріоритет (або він нульовий)"
 
 #. TRANSLATOR: %u is a line number, the first %s is a filename of a file with the extension "second %s" and the third %s is a unique identifier for bugreports
 #: apt-pkg/sourcelist.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Malformed entry %u in %s file %s (%s)"
-msgstr "Спотворений запис про перепризначення (override) %s на рядку %llu #1"
+msgstr "Неправильно сформований запис %u у файлі %s %s (%s)"
 
 #: apt-pkg/sourcelist.cc
 #, c-format
 msgid "Malformed line %u in source list %s (type)"
-msgstr "Спотворений рядок %u у переліку джерел %s (тип)"
+msgstr "Некоректний рядок %u у списку джерел %s (тип джерела)"
 
 #: apt-pkg/sourcelist.cc
 #, c-format
 msgid "Type '%s' is not known on line %u in source list %s"
-msgstr "Невідомий тип '%s' на рядку %u в переліку джерел %s"
+msgstr "Тип '%s' невідомий у рядку %u у списку джерел %s"
 
 #: apt-pkg/sourcelist.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Malformed stanza %u in source list %s (type)"
-msgstr "Спотворений рядок %u у переліку джерел %s (тип)"
+msgstr "Некоректний запис (stanza) %u у списку джерел %s (тип джерела)"
 
 #: apt-pkg/sourcelist.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Type '%s' is not known on stanza %u in source list %s"
-msgstr "Невідомий тип '%s' на рядку %u в переліку джерел %s"
+msgstr "Тип '%s' не відомий у записі (stanza) %u у списку джерел %s"
 
 #: apt-pkg/sourcelist.cc apt-private/private-install.cc
 #, c-format
 msgid "Unsupported file %s given on commandline"
-msgstr ""
+msgstr "Непідтримуваний файл %s, заданий у командному рядку"
 
 #: apt-pkg/srcrecords.cc
-#, fuzzy
-#| msgid "You must put some 'source' URIs in your sources.list"
 msgid "You must put some 'deb-src' URIs in your sources.list"
-msgstr "Додайте деякі посилання (URI) на вихідні тексти у ваш sources.list"
+msgstr "Ви повинні додати кілька URI типу ‘deb-src’ у файл sources.list"
 
 #: apt-pkg/tagfile.cc
 #, c-format
 msgid "Cannot convert %s to integer: out of range"
-msgstr ""
+msgstr "Неможливо перетворити %s на ціле число: поза діапазоном"
 
 #: apt-pkg/update.cc
 msgid ""
 "Some index files failed to download. They have been ignored, or old ones "
 "used instead."
 msgstr ""
-"Деякі індексні файли не вдалося завантажити. Вони були зігноровані, або "
-"замість них були використані старіші версії."
+"Деякі індексні файли не вдалося завантажити. Їх проігноровано або замість "
+"них використано старі файли."
 
 #. TRANSLATOR: Very short word to be displayed before unchanged files in 'apt-get update'
 #: apt-private/acqprogress.cc
@@ -1699,14 +1718,14 @@ msgstr "Пом:%lu %s"
 #: apt-private/acqprogress.cc
 #, c-format
 msgid "Fetched %sB in %s (%sB/s)\n"
-msgstr "Отримано %sB за %sB (%sB/s)\n"
+msgstr "Отримано %sB за %s (%sB/s)\n"
 
 #: apt-private/acqprogress.cc
 msgid " [Working]"
-msgstr " [Йде робота]"
+msgstr " [Виконується]"
 
 #: apt-private/acqprogress.cc
-#, fuzzy, c-format
+#, c-format
 msgid ""
 "Media change: please insert the disc labeled\n"
 " '%s'\n"
@@ -1714,13 +1733,14 @@ msgid ""
 msgstr ""
 "Зміна носія: вставте диск з міткою\n"
 " '%s'\n"
-"у пристрій '%s' і натисніть Enter\n"
+"у пристрій '%s' і натисніть [Enter]\n"
 
 #: apt-private/acqprogress.cc
 msgid ""
 "Do you want to accept these changes and continue updating from this "
 "repository?"
 msgstr ""
+"Ви хочете прийняти ці зміни та продовжити оновлення з цього репозиторію?"
 
 #: apt-private/private-cachefile.cc
 msgid "Correcting dependencies..."
@@ -1732,11 +1752,11 @@ msgstr " невдача."
 
 #: apt-private/private-cachefile.cc
 msgid "Unable to correct dependencies"
-msgstr "Неможливо скоригувати залежності"
+msgstr "Неможливо виправити залежності"
 
 #: apt-private/private-cachefile.cc
 msgid "Unable to minimize the upgrade set"
-msgstr "Неможливо мінімізувати набір оновлень"
+msgstr "Не вдалося скоротити набір оновлень"
 
 #: apt-private/private-cachefile.cc
 msgid " Done"
@@ -1745,43 +1765,42 @@ msgstr " Виконано"
 #: apt-private/private-cachefile.cc apt-private/private-install.cc
 msgid "You might want to run 'apt --fix-broken install' to correct these."
 msgstr ""
-"Для виправлення цих помилок ви можете скористатися 'apt --fix-broken "
-"install'."
+"Можливо, вам варто виконати команду 'apt --fix-broken install', щоб "
+"виправити це."
 
 #: apt-private/private-cachefile.cc apt-private/private-install.cc
 msgid ""
 "Unmet dependencies. Try 'apt --fix-broken install' with no packages (or "
 "specify a solution)."
 msgstr ""
-"Незадоволені залежності. Спробуйте виконати 'apt --fix-broken install', не "
-"вказуючи назв пакунків (або вкажіть рішення)."
+"Невиконані залежності. Спробуйте ‘apt --fix-broken install’ без пакунків "
+"(або вкажіть розв’язання)."
 
 #: apt-private/private-cacheset.cc apt-private/private-search.cc
 msgid "Sorting"
-msgstr ""
+msgstr "Сортування"
 
 #: apt-private/private-cacheset.cc
 #, c-format
 msgid "Note, selecting '%s' for task '%s'\n"
-msgstr "Помітьте, вибирається '%s' для завдання '%s'\n"
+msgstr "Зауважте: вибрано ‘%s’ для завдання ‘%s’\n"
 
 #: apt-private/private-cacheset.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Note, selecting '%s' for glob '%s'\n"
-msgstr "Помітьте, вибирається '%s' для регулярного виразу '%s'\n"
+msgstr "Зауважте: вибрано '%s' для шаблону '%s'\n"
 
 #: apt-private/private-cacheset.cc
 #, c-format
 msgid "Note, selecting '%s' for regex '%s'\n"
-msgstr "Помітьте, вибирається '%s' для регулярного виразу '%s'\n"
+msgstr "Зауважте: вибрано '%s' для регулярного виразу '%s'\n"
 
 #: apt-private/private-cacheset.cc
 #, c-format
 msgid "Package %s is a virtual package provided by:\n"
-msgstr "Пакунок %s - віртуальний, його функції надаються пакунками:\n"
+msgstr "Пакунок %s є віртуальним пакунком, який надається такими пакунками:\n"
 
 #: apt-private/private-cacheset.cc
-#, fuzzy
 msgid " [Installed]"
 msgstr " [Встановлено]"
 
@@ -1800,10 +1819,9 @@ msgid ""
 "This may mean that the package is missing, has been obsoleted, or\n"
 "is only available from another source\n"
 msgstr ""
-"Пакунок %s недоступний, але згадується у переліку залежностей іншого "
-"пакунка.\n"
-"Це може означати, що пакунок відсутній, застарів, або доступний з джерел, не "
-"згаданих в sources.list\n"
+"Пакунок %s недоступний, але на нього посилається інший пакунок.\n"
+"Це може означати, що пакунок відсутній, застарів, або доступний\n"
+"лише з іншого джерела\n"
 
 #: apt-private/private-cacheset.cc
 msgid "However the following packages replace it:"
@@ -1817,20 +1835,20 @@ msgstr "Для пакунка '%s' не знайдено кандидатів н
 #: apt-private/private-cacheset.cc
 #, c-format
 msgid "Virtual packages like '%s' can't be removed\n"
-msgstr "Віртуальні пакунки як '%s' не можуть бути видаленими\n"
+msgstr "Віртуальні пакунки, такі як '%s' не можна видалити\n"
 
 #. TRANSLATORS: Note, this is not an interactive question
 #: apt-private/private-cacheset.cc apt-private/private-install.cc
 #, c-format
 msgid "Package '%s' is not installed, so not removed. Did you mean '%s'?\n"
 msgstr ""
-"Пакунок '%s' не встановлений, тому не видалений. Можливо ви мали на увазі "
-"'%s'?\n"
+"Пакунок '%s' не було встановлено, тому його не видалено. Можливо ви мали на "
+"увазі '%s'?\n"
 
 #: apt-private/private-cacheset.cc apt-private/private-install.cc
 #, c-format
 msgid "Package '%s' is not installed, so not removed\n"
-msgstr "Пакунок '%s' не встановлений, тому не видалений\n"
+msgstr "Пакунок '%s' не було встановлено, тому його не видалено\n"
 
 #: apt-private/private-cacheset.cc
 #, c-format
@@ -1839,12 +1857,12 @@ msgstr "Помітьте, вибирається '%s' замість '%s'\n"
 
 #: apt-private/private-cmndline.cc
 msgid "Most used commands:"
-msgstr ""
+msgstr "Найбільш використовувані команди:"
 
 #: apt-private/private-cmndline.cc
 #, c-format
 msgid "See %s for more information about the available commands."
-msgstr ""
+msgstr "Див. %s для отримання додаткової інформації про доступні команди."
 
 #: apt-private/private-cmndline.cc
 msgid ""
@@ -1853,6 +1871,10 @@ msgid ""
 "Package and version choices can be expressed via apt_preferences(5).\n"
 "Security details are available in apt-secure(8).\n"
 msgstr ""
+"Параметри конфігурації та синтаксис детально описані в apt.conf(5).\n"
+"Інформацію про налаштування джерел можна знайти в sources.list(5).\n"
+"Вибір пакунка та версії можна задати через apt_preferences(5).\n"
+"Відомості про безпеку доступні в apt-secure(8).\n"
 
 #: apt-private/private-cmndline.cc
 msgid "This APT has Super Cow Powers."
@@ -1860,194 +1882,182 @@ msgstr "Цей APT має Супер-Коров'ячу Силу."
 
 #: apt-private/private-cmndline.cc
 msgid "This APT helper has Super Meep Powers."
-msgstr ""
+msgstr "Цей помічник APT має Супер Meep‑сили."
 
 #: apt-private/private-cmndline.cc
 msgid ""
 "--force-yes is deprecated, use one of the options starting with --allow "
 "instead."
 msgstr ""
+"--force-yes застарів, замість нього використовуйте один із параметрів, що "
+"починаються з --allow."
 
 #: apt-private/private-depends.cc apt-private/private-download.cc
 #: apt-private/private-show.cc cmdline/apt-mark.cc
 msgid "No packages found"
-msgstr "Не знайдено жодного пакунка"
+msgstr "Пакунки не знайдено"
 
 #: apt-private/private-download.cc
 msgid "WARNING: The following packages cannot be authenticated!"
-msgstr "УВАГА: Наступні пакунки неможливо автентифікувати!"
+msgstr "УВАГА: наступні пакунки не можуть бути автентифіковані!"
 
 #: apt-private/private-download.cc
 msgid "Authentication warning overridden.\n"
-msgstr "Автентифікаційне попередження не прийнято до уваги.\n"
+msgstr "Попередження автентифікації проігноровано.\n"
 
 #: apt-private/private-download.cc
 msgid "Some packages could not be authenticated"
-msgstr "Деякі пакунки неможливо автентифікувати"
+msgstr "Деякі пакунки не можуть бути автентифіковані"
 
 #: apt-private/private-download.cc
 msgid "Install these packages without verification?"
 msgstr "Встановити ці пакунки без перевірки?"
 
 #: apt-private/private-download.cc
-#, fuzzy
 msgid ""
 "There were unauthenticated packages and -y was used without --allow-"
 "unauthenticated"
-msgstr "Виявлено проблеми, а опція -y була використана без --force-yes"
+msgstr ""
+"Були неавтентифіковані пакунки, і -y був використаний без --allow-"
+"unauthenticated"
 
 #: apt-private/private-download.cc
 #, c-format
 msgid "Couldn't determine free space in %s"
-msgstr "Не вдалося визначити кількість вільного місця в %s"
+msgstr "Не вдалося визначити вільне місце в %s"
 
 #: apt-private/private-download.cc
 #, c-format
 msgid "You don't have enough free space in %s."
-msgstr "Недостатньо вільного місця в %s."
+msgstr "У вас недостатньо вільного місця в %s."
 
 #: apt-private/private-download.cc
 msgid "Unable to lock the download directory"
-msgstr "Неможливо заблокувати директорію для завантаження"
+msgstr "Не вдалося заблокувати каталог завантажень"
 
 #: apt-private/private-history.cc
-#, fuzzy
-#| msgid "Installing %s"
 msgid "Install"
-msgstr "Встановлюється %s"
+msgstr "Встановити"
 
 #: apt-private/private-history.cc
-#, fuzzy
 msgid "Reinstall"
-msgstr " [Встановлено]"
+msgstr "Перевстановити"
 
 #: apt-private/private-history.cc
 msgid "Upgrade"
-msgstr ""
+msgstr "Оновити"
 
 #: apt-private/private-history.cc
-#, fuzzy
-#| msgid "%lu downgraded, "
 msgid "Downgrade"
-msgstr "%lu замінено на старіші версії, "
+msgstr "Понизити версію"
 
 #: apt-private/private-history.cc
-#, fuzzy
-#| msgid "Removed %s"
 msgid "Remove"
-msgstr "Видалено %s"
+msgstr "Видалити"
 
 #: apt-private/private-history.cc
 msgid "Purge"
-msgstr ""
+msgstr "Повністю видалити"
 
 #: apt-private/private-history.cc
 msgid "Undefined"
-msgstr ""
+msgstr "Не визначено"
 
 #: apt-private/private-history.cc
 msgid "ID"
-msgstr ""
+msgstr "Ідентифікатор"
 
 #: apt-private/private-history.cc
 msgid "Command line"
-msgstr ""
+msgstr "Командний рядок"
 
 #. NOTE: if date format is different,
 #. this width needs to change
 #: apt-private/private-history.cc
 msgid "Date and Time"
-msgstr ""
+msgstr "Дата і час"
 
 #. width for datestring
 #: apt-private/private-history.cc
 msgid "Action"
-msgstr ""
+msgstr "Дія"
 
 #. 9 chars longest action type
 #: apt-private/private-history.cc
 msgid "Changes"
-msgstr ""
+msgstr "Зміни"
 
 #: apt-private/private-history.cc
-#, fuzzy
 msgid "automatic"
-msgstr " [Встановлено]"
+msgstr "автоматично"
 
 #: apt-private/private-history.cc
 msgid "Transaction ID"
-msgstr ""
+msgstr "Ідентифікатор транзакції"
 
 #: apt-private/private-history.cc
 msgid "Start time"
-msgstr ""
+msgstr "Час початку"
 
 #: apt-private/private-history.cc
 msgid "End time"
-msgstr ""
+msgstr "Час завершення"
 
 #: apt-private/private-history.cc
 msgid "Requested by"
-msgstr ""
+msgstr "Запит надіслано"
 
 #: apt-private/private-history.cc
 msgid "Error"
-msgstr ""
+msgstr "Помилка"
 
 #: apt-private/private-history.cc
 msgid "Comment"
-msgstr ""
+msgstr "Коментар"
 
 #. For each performed action, print what it did to each package
 #: apt-private/private-history.cc
-#, fuzzy
-#| msgid "No packages found"
 msgid "Packages changed"
-msgstr "Не знайдено жодного пакунка"
+msgstr "Пакунки змінено"
 
 #: apt-private/private-history.cc
-#, fuzzy, c-format
-#| msgid "Couldn't find package %s"
+#, c-format
 msgid "Could not find package %s"
-msgstr "Не можу знайти пакунок %s"
+msgstr "Не вдалося знайти пакунок %s"
 
 #: apt-private/private-history.cc
-#, fuzzy, c-format
-#| msgid "but it is not installed"
+#, c-format
 msgid "Tried to remove %s, but it is not installed"
-msgstr "але він не встановлений"
+msgstr "Спробував видалити %s, але він не встановлений"
 
 #: apt-private/private-history.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Could not find given version %s of %s"
-msgstr "Ігнорувати недоступну версію '%s' пакунку '%s'"
+msgstr "Не вдалося знайти задану версію %s від %s"
 
 #: apt-private/private-history.cc
 msgid "Incorrect usage, no ID was given."
-msgstr ""
+msgstr "Неправильне використання, ідентифікатор не надано."
 
 #: apt-private/private-history.cc
-#, fuzzy, c-format
-#| msgid "%s not a valid DEB package."
+#, c-format
 msgid "'%s' not a valid ID."
-msgstr "%s не є правильним DEB пакунком."
+msgstr "'%s' не є дійсним ідентифікатором."
 
 #: apt-private/private-history.cc
 #, c-format
 msgid "Transaction ID '%ld' out of bounds."
-msgstr ""
+msgstr "Ідентифікатор транзакції '%ld' поза межами дозволеного."
 
 #: apt-private/private-history.cc
-#, fuzzy, c-format
-#| msgid "Could not resolve '%s'"
+#, c-format
 msgid "Could not read %s"
-msgstr "Не можу знайти IP адрес для %s"
+msgstr "Не вдалося прочитати %s"
 
 #: apt-private/private-history.cc
-#, fuzzy, c-format
-#| msgid "Could not resolve '%s'"
+#, c-format
 msgid "Could not read: %s"
-msgstr "Не можу знайти IP адрес для %s"
+msgstr "Не вдалося прочитати: %s"
 
 #: apt-private/private-install.cc
 msgid ""
@@ -2056,9 +2066,10 @@ msgid ""
 "distribution that some required packages have not yet been created\n"
 "or been moved out of Incoming."
 msgstr ""
-"Деякі пакунки неможливо встановити. Можливо, Ви просите неможливого,\n"
-"або ж використовуєте нестабільний дистрибутив, і запитані Вами пакунки\n"
-"ще не створені або були вилучені з Incoming."
+"Деякі пакунки неможливо встановити. Це може означати, що ви\n"
+"запросили неможливу комбінацію, або якщо ви використовуєте\n"
+"нестабільну гілку, деякі потрібні пакунки ще не створені або\n"
+"вже переміщені з Incoming."
 
 #.
 #. if (Packages == 1)
@@ -2072,112 +2083,112 @@ msgstr ""
 #.
 #: apt-private/private-install.cc
 msgid "The following information may help to resolve the situation:"
-msgstr "Наступна інформація можливо допоможе Вам виправити ситуацію:"
+msgstr "Наступна інформація може допомогти вирішити ситуацію:"
 
 #: apt-private/private-install.cc
 msgid "Broken packages"
-msgstr "Зламані пакунки"
+msgstr "Пошкоджені пакунки"
 
 #: apt-private/private-install.cc
-#, fuzzy
-#| msgid "Write error"
 msgid "Writing error report"
-msgstr "Помилка запису"
+msgstr "Звіт про помилку запису"
 
 #: apt-private/private-install.cc
 msgid ""
 "Unmerged usr is no longer supported, use usrmerge to convert to a merged-usr "
 "system."
 msgstr ""
+"Схема файлової системи без об’єднаного /usr більше не підтримується. "
+"Використайте usrmerge, щоб перейти на систему з об’єднаним /usr."
 
 #. TRANSLATORS: %s is a url to a page describing merged-usr (bookworm release notes)
 #: apt-private/private-install.cc
 #, c-format
 msgid "See %s for more details."
-msgstr ""
+msgstr "Див. %s для отримання додаткової інформації."
 
 #: apt-private/private-install.cc
 msgid ""
 "Unable to fetch some archives, maybe run apt update or try with --fix-"
 "missing?"
 msgstr ""
-"Неможливо завантажити деякі архіви, імовірно треба виконати apt update або "
-"спробувати повторити запуск з ключем --fix-missing?"
+"Не вдається отримати деякі архіви, можливо запустіть apt update або "
+"спробуйте додати --fix-missing?"
 
 #: apt-private/private-install.cc
 msgid "Internal error, InstallPackages was called with broken packages!"
-msgstr ""
-"Внутрішня помилка, InstallPackages була викликана з непрацездатними "
-"пакунками!"
+msgstr "Внутрішня помилка, InstallPackages викликано з пошкодженими пакунками!"
 
 #: apt-private/private-install.cc
 msgid "Packages need to be removed but remove is disabled."
-msgstr "Необхідно видалити пакунки, але видалення заборонене."
+msgstr "Пакунки потрібно видалити, але видалення вимкнено."
 
 #: apt-private/private-install.cc
-#, fuzzy
 msgid ""
 "Essential packages were removed and -y was used without --allow-remove-"
 "essential."
-msgstr "Виявлено проблеми, а опція -y була використана без --force-yes"
+msgstr ""
+"Критично необхідні пакунки було видалено, а -y було використано без --allow-"
+"remove-essential."
 
 #: apt-private/private-install.cc
-#, fuzzy
 msgid "Packages were downgraded and -y was used without --allow-downgrades."
-msgstr "Виявлено проблеми, а опція -y була використана без --force-yes"
+msgstr "Версії пакунків було понижено і використано -y без --allow-downgrades."
 
 #: apt-private/private-install.cc
 msgid ""
 "Held packages were changed and -y was used without --allow-change-held-"
 "packages."
 msgstr ""
+"Утримувані пакунки було змінено, і було використано -y без --allow-change-"
+"held-packages."
 
 #: apt-private/private-install.cc
 msgid "Internal error, Ordering didn't finish"
-msgstr "Внутрішня помилка, Ordering не завершилася"
+msgstr "Внутрішня помилка, етап упорядкування не завершився"
 
 #: apt-private/private-install.cc
 msgid "How odd... The sizes didn't match, email apt@packages.debian.org"
-msgstr "Дивно... Розбіжність розмірів, напишіть на apt@packages.debian.org"
+msgstr "Як дивно... Розміри не збіглися, напишіть на apt@packages.debian.org"
 
 #: apt-private/private-install.cc
-#, fuzzy, c-format
-#| msgid "Downloading %s %s"
+#, c-format
 msgid "  Download size: %sB / %sB\n"
-msgstr "Завантаження %s %s"
+msgstr " Розмір завантаження: %sб / %sб\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement strings, so %sB will be correctly translate in e.g. 1,5 MB
 #: apt-private/private-install.cc
 #, c-format
 msgid "Need to get %sB/%sB of archives.\n"
-msgstr "Необхідно завантажити %sB/%sB архівів.\n"
+msgstr "Потрібно отримати %sб/%sб архівів.\n"
 
 #: apt-private/private-install.cc
-#, fuzzy, c-format
-#| msgid "Downloading %s %s"
+#, c-format
 msgid "  Download size: %sB\n"
-msgstr "Завантаження %s %s"
+msgstr " Розмір завантаження: %sб\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement string, so %sB will be correctly translate in e.g. 1,5 MB
 #: apt-private/private-install.cc
 #, c-format
 msgid "Need to get %sB of archives.\n"
-msgstr "Необхідно завантажити %sB архівів.\n"
+msgstr ""
+"Потрібно отримати %sб архівів.\n"
+"\n"
 
 #: apt-private/private-install.cc
 #, c-format
 msgid "After this operation, %sB of additional disk space will be used.\n"
 msgstr ""
-"Після цієї операції об'єм зайнятого дискового простору зросте на %sB.\n"
+"Після цієї операції буде використано %sб додаткового дискового простору.\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement string, so %sB will be correctly translate in e.g. 1,5 MB
 #: apt-private/private-install.cc
 #, c-format
 msgid "Space needed: %sB / %sB available\n"
-msgstr ""
+msgstr "Потрібно місця: %sб / %sб вільно\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement string, so %sB will be correctly translate in e.g. 1,5 MB
@@ -2185,6 +2196,8 @@ msgstr ""
 #, c-format
 msgid "More space needed than available: %sB > %sB, installation may fail"
 msgstr ""
+"Потрібно більше місця, ніж є: %sб > %sб, встановлення може завершитися "
+"невдачею"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement string, so %sB will be correctly translate in e.g. 1,5 MB -
@@ -2194,7 +2207,7 @@ msgstr ""
 #: apt-private/private-install.cc
 #, c-format
 msgid "in %s:  %sB / %sB available\n"
-msgstr ""
+msgstr "в %s:  %sб / %sб доступно\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement string, so %sB will be correctly translate in e.g. 1,5 MB
@@ -2204,44 +2217,45 @@ msgstr ""
 msgid ""
 "More space needed in %s than available: %sB > %sB, installation may fail"
 msgstr ""
+"Потрібно більше місця в %s, ніж є: %sб > %sб, встановлення може завершитися "
+"невдачею"
 
 #: apt-private/private-install.cc
 #, c-format
 msgid "Space needed: %sB\n"
-msgstr ""
+msgstr "Потрібно місця: %sB\n"
 
 #: apt-private/private-install.cc
-#, fuzzy, c-format
-#| msgid "Stored label: %s\n"
+#, c-format
 msgid "  Freed space: %sB\n"
-msgstr "Записано мітку: %s\n"
+msgstr "  Звільнено місця: %sб\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement string, so %sB will be correctly translate in e.g. 1,5 MB
 #: apt-private/private-install.cc
 #, c-format
 msgid "After this operation, %sB disk space will be freed.\n"
-msgstr ""
-"Після цієї операції об'єм зайнятого дискового простору зменшиться на %sB.\n"
+msgstr "Після цієї операції буде звільнено %sб дискового простору.\n"
 
 #: apt-private/private-install.cc
 msgid "Trivial Only specified but this is not a trivial operation."
-msgstr ""
-"Вказано виконання тільки тривіальних операцій, але це не тривіальна операція."
+msgstr "Задано параметр Trivial Only, але ця операція не є тривіальною."
 
 #: apt-private/private-install.cc
 msgid ""
 "Removing essential system-critical packages is not permitted. This might "
 "break the system."
 msgstr ""
+"Видалення важливих системно-критичних пакунків заборонено. Це може призвести "
+"до порушення роботи системи."
 
 #: apt-private/private-install.cc
 msgid "Continue anyway?"
-msgstr ""
+msgstr "Все одно продовжити?"
 
 #: apt-private/private-install.cc
 msgid "Continue?"
-msgstr ""
+msgstr "Продовжити?"
 
 #: apt-private/private-install.cc cmdline/apt-mark.cc
 msgid "Do you want to continue?"
@@ -2257,19 +2271,19 @@ msgstr "Деякі файли не вдалося завантажити"
 
 #: apt-private/private-install.cc apt-private/private-source.cc
 msgid "Download complete and in download only mode"
-msgstr "Завантаження завершено в режимі \"тільки завантаження\""
+msgstr "Завантаження завершено, режим download only"
 
 #: apt-private/private-install.cc
 msgid "--fix-missing and media swapping is not currently supported"
-msgstr "--fix-missing і зміна носія в даний момент не підтримується"
+msgstr "--fix-missing та заміна носіїв наразі не підтримуються"
 
 #: apt-private/private-install.cc
 msgid "Unable to correct missing packages."
-msgstr "Неможливо виправити втрачені пакунки."
+msgstr "Не вдається виправити відсутні пакунки."
 
 #: apt-private/private-install.cc
 msgid "Aborting install."
-msgstr "Переривається встановлення."
+msgstr "Переривання встановлення."
 
 #: apt-private/private-install.cc
 msgid ""
@@ -2279,34 +2293,34 @@ msgid_plural ""
 "The following packages disappeared from your system as\n"
 "all files have been overwritten by other packages:"
 msgstr[0] ""
-"Вказаний пакунок зник з вашої системи, так як\n"
-"усі файли були перезаписані іншими пакунками:"
+"Наступний пакунок зник з вашої системи, оскільки\n"
+"всі файли були перезаписані іншими пакунками:"
 msgstr[1] ""
-"Вказані пакунки зникли з вашої системи, так як\n"
-"усі файли були перезаписані іншими пакунками:"
+"Наступні пакунки зникли з вашої системи, оскільки\n"
+"всі файли були перезаписані іншими пакунками:"
 msgstr[2] ""
-"Вказані пакунки зникли з вашої системи, так як\n"
-"усі файли були перезаписані іншими пакунками:"
+"Наступні пакунки зникли з вашої системи, оскільки\n"
+"всі файли були перезаписані іншими пакунками:"
 
 #: apt-private/private-install.cc
 msgid "Note: This is done automatically and on purpose by dpkg."
-msgstr "Увага: це зроблено автоматично і умисно dpkg'ем."
+msgstr "Примітка: це виконується автоматично й навмисно dpkg."
 
 #: apt-private/private-install.cc
 msgid "We are not supposed to delete stuff, can't start AutoRemover"
-msgstr "Нам не дозволено видаляти, неможливо запустити AutoRemover"
+msgstr "Видалення тут не дозволено, AutoRemover не запускається"
 
 #: apt-private/private-install.cc
 msgid ""
 "Hmm, seems like the AutoRemover destroyed something which really\n"
 "shouldn't happen. Please file a bug report against apt."
 msgstr ""
-"Хм, виглядає так, що AutoRemover помилково знищив щось потрібне.\n"
-"Будь-ласка відправте багрепорт щодо apt."
+"Хм, схоже, що AutoRemover щось знищив, чого насправді не мало б\n"
+"статися. Будь ласка, надішліть звіт про помилку з apt."
 
 #: apt-private/private-install.cc
 msgid "Internal Error, AutoRemover broke stuff"
-msgstr "Внутрішня Помилка, AutoRemover щось поламав"
+msgstr "Внутрішня помилка, AutoRemover поламав пакунки"
 
 #: apt-private/private-install.cc
 #, c-format
@@ -2340,7 +2354,7 @@ msgstr[2] ""
 
 #: apt-private/private-install.cc
 msgid "Result calculated by the 3.0 solver."
-msgstr ""
+msgstr "Результат отриманий за допомогою розв'язувача 3.0."
 
 #: apt-private/private-install.cc
 msgid "Suggested packages:"
@@ -2351,32 +2365,29 @@ msgid "Recommended packages:"
 msgstr "Рекомендовані пакунки:"
 
 #: apt-private/private-install.cc
-#, fuzzy
 msgid "The following additional packages will be installed:"
-msgstr "Будуть встановлені наступні додаткові пакунки:"
+msgstr "Будуть встановлені такі додаткові пакунки:"
 
 #: apt-private/private-install.cc
 #, c-format
 msgid "Skipping %s, it is already installed and upgrade is not set.\n"
-msgstr ""
-"Пропускається %s, пакунок вже встановлений і опція ОНОВИТИ не встановлена.\n"
+msgstr "Пропускається %s, він вже встановлений, а оновлення не налаштовано.\n"
 
 #: apt-private/private-install.cc
 #, c-format
 msgid "Skipping %s, it is not installed and only upgrades are requested.\n"
-msgstr ""
-"Пропускається %s, пакунок не встановлений, а запитуються тільки оновлення.\n"
+msgstr "Пропускається %s, він не встановлений, запитуються лише оновлення.\n"
 
 #: apt-private/private-install.cc
 #, c-format
 msgid "Reinstallation of %s is not possible, it cannot be downloaded.\n"
-msgstr "Перевстановлення %s неможливе, бо він не може бути завантаженим.\n"
+msgstr "Перевстановлення %s неможливе, він не може бути завантаженим.\n"
 
 #. TRANSLATORS: First string is package name, second is version
 #: apt-private/private-install.cc
-#, fuzzy, c-format
+#, c-format
 msgid "%s is already the newest version (%s).\n"
-msgstr "Вже встановлена найновіша версія %s.\n"
+msgstr "%s вже має найновішу версію (%s).\n"
 
 #: apt-private/private-install.cc cmdline/apt-get.cc cmdline/apt-mark.cc
 #, c-format
@@ -2395,7 +2406,7 @@ msgstr "Обрана версія '%s' (%s) для '%s' через '%s'\n"
 
 #: apt-private/private-list.cc
 msgid "Listing"
-msgstr ""
+msgstr "Виведення списку"
 
 #: apt-private/private-list.cc
 #, c-format
@@ -2403,8 +2414,14 @@ msgid "There is %i additional version. Please use the '-a' switch to see it"
 msgid_plural ""
 "There are %i additional versions. Please use the '-a' switch to see them."
 msgstr[0] ""
+"Існує %i додаткова версія. Будь ласка, скористайтеся параметром '-a', щоб "
+"переглянути її"
 msgstr[1] ""
+"Існує %i додаткових версії. Будь ласка, скористайтеся параметром '-a', щоб "
+"переглянути їх."
 msgstr[2] ""
+"Існує %i додаткових версій. Будь ласка, скористайтеся параметром '-a', щоб "
+"переглянути їх."
 
 #. TRANSLATORS: placeholder is a binary name like apt or apt-get
 #: apt-private/private-main.cc
@@ -2415,61 +2432,58 @@ msgid ""
 "      Keep also in mind that locking is deactivated,\n"
 "      so don't depend on the relevance to the real current situation!\n"
 msgstr ""
-"УВАГА: Це тільки симуляція!\n"
-"       %s потребує права root для реального запуску.\n"
-"       Також не забувайте, що блокування вимикається,\n"
-"       тому не очікуйте на відповідність поточній реальній ситуації!\n"
+"ПРИМІТКА: Це лише симуляція!\n"
+"       %s потребує права root для реального виконання.\n"
+"       Також не забувайте, що блокування вимкнено,\n"
+"       тому не вважайте ці результати актуальними для реальної ситуації!\n"
 
 #: apt-private/private-output.cc apt-private/private-show.cc
 msgid "unknown"
-msgstr ""
+msgstr "невідомо"
 
 #: apt-private/private-output.cc
-#, fuzzy, c-format
+#, c-format
 msgid "[installed,upgradable to: %s]"
-msgstr " [Встановлено]"
+msgstr "[встановлено, можна оновити до: %s]"
 
 #: apt-private/private-output.cc
-#, fuzzy
 msgid "[installed,local]"
-msgstr " [Встановлено]"
+msgstr "[встановлено, локально]"
 
 #: apt-private/private-output.cc
 msgid "[installed,auto-removable]"
-msgstr ""
+msgstr "[встановлено, автоматично видаляється]"
 
 #: apt-private/private-output.cc
-#, fuzzy
 msgid "[installed,automatic]"
-msgstr " [Встановлено]"
+msgstr "[встановлено, автоматично]"
 
 #: apt-private/private-output.cc
-#, fuzzy
 msgid "[installed]"
-msgstr " [Встановлено]"
+msgstr "[встановлено]"
 
 #: apt-private/private-output.cc
 #, c-format
 msgid "[upgradable from: %s]"
-msgstr ""
+msgstr "[можна оновити з: %s]"
 
 #: apt-private/private-output.cc
 msgid "[residual-config]"
-msgstr ""
+msgstr "[залишкові конфігураційні файли]"
 
 #: apt-private/private-output.cc
 #, c-format
 msgid "but %s is installed"
-msgstr "але %s вже встановлений"
+msgstr "але %s встановлено"
 
 #: apt-private/private-output.cc
 #, c-format
 msgid "but %s is to be installed"
-msgstr "але %s буде встановлений"
+msgstr "але %s має бути встановлено"
 
 #: apt-private/private-output.cc
 msgid "but it is not installable"
-msgstr "але він не може бути встановлений"
+msgstr "але його не можна встановити"
 
 #: apt-private/private-output.cc
 msgid "but it is a virtual package"
@@ -2485,104 +2499,92 @@ msgstr "але він не встановлений"
 
 #: apt-private/private-output.cc
 msgid " or"
-msgstr " чи"
+msgstr " або"
 
 #: apt-private/private-output.cc
 msgid "The following packages have unmet dependencies:"
-msgstr "Пакунки, що мають незадоволені залежності:"
+msgstr "Наступні пакунки мають невиконані залежності:"
 
 #: apt-private/private-output.cc
-#, fuzzy
-#| msgid "Failed to satisfy %s dependency for %s: %s"
 msgid "Unsatisfied dependencies:"
-msgstr "Неможливо задовольнити залежність типу %s для пакунка %s: %s"
+msgstr "Невиконані залежності:"
 
 #: apt-private/private-output.cc
 msgid "The following NEW packages will be installed:"
-msgstr "НОВІ пакунки, які будуть встановлені:"
+msgstr "Будуть встановлені такі НОВІ пакунки:"
 
 #: apt-private/private-output.cc
-#, fuzzy
-#| msgid "Installing %s"
 msgid "Installing:"
-msgstr "Встановлюється %s"
+msgstr "Встановлення:"
 
 #: apt-private/private-output.cc
-#, fuzzy
-#| msgid "Total dependencies: "
 msgid "Installing dependencies:"
-msgstr "Всього залежностей: "
+msgstr "Встановлення залежностей:"
 
 #: apt-private/private-output.cc
 msgid "REMOVING:"
-msgstr ""
+msgstr "ВИДАЛЕННЯ:"
 
 #: apt-private/private-output.cc
 msgid "The following packages will be REMOVED:"
-msgstr "Пакунки, які будуть ВИДАЛЕНІ:"
+msgstr "Наступні пакунки будуть ВИДАЛЕНІ:"
 
 #: apt-private/private-output.cc
-#, fuzzy
-#| msgid "The following packages have been kept back:"
 msgid "The following upgrades have been deferred due to phasing:"
-msgstr "Пакунки, які залишені в незмінному стані:"
+msgstr "Наступні оновлення були відкладені через поетапне впровадження:"
 
 #: apt-private/private-output.cc
-#, fuzzy
-#| msgid "The following packages have been kept back:"
 msgid "Not upgrading yet due to phasing:"
-msgstr "Пакунки, які залишені в незмінному стані:"
+msgstr "Ще не оновлюється через поетапне впровадження:"
 
 #: apt-private/private-output.cc
 msgid "Not upgrading:"
-msgstr ""
+msgstr "Не оновлюються:"
 
 #: apt-private/private-output.cc
 msgid "The following packages have been kept back:"
-msgstr "Пакунки, які залишені в незмінному стані:"
+msgstr "Наступні пакунки залишено без оновлення:"
 
 #: apt-private/private-output.cc
 msgid "The following packages will be upgraded:"
-msgstr "Пакунки, які будуть ОНОВЛЕНІ:"
+msgstr "Наступні пакунки будуть оновлені:"
 
 #: apt-private/private-output.cc
 msgid "Upgrading:"
-msgstr ""
+msgstr "Оновлення:"
 
 #: apt-private/private-output.cc
 msgid "DOWNGRADING:"
-msgstr ""
+msgstr "ЗНИЖЕННЯ ВЕРСІЇ:"
 
 #: apt-private/private-output.cc
 msgid "The following packages will be DOWNGRADED:"
-msgstr "Пакунки, які будуть замінені на СТАРІШІ версії:"
+msgstr "Наступні пакунки будуть замінені на ПОПЕРЕДНІ ВЕРСІЇ:"
 
 #: apt-private/private-output.cc
-#, fuzzy
-#| msgid "Pinned packages:"
 msgid "Changing held packages:"
-msgstr "Зафіксовані пакунки:"
+msgstr "Зміна зафіксованих пакунків:"
 
 #: apt-private/private-output.cc
 msgid "The following held packages will be changed:"
-msgstr "Пакунки, які мали б залишитися без змін, але будуть замінені:"
+msgstr "Наступні зафіксовані пакунки будуть змінені:"
 
 #: apt-private/private-output.cc
 #, c-format
 msgid "%s (due to %s)"
-msgstr "%s (внаслідок %s)"
+msgstr "%s (через %s)"
 
 #: apt-private/private-output.cc
 msgid ""
 "WARNING: The following essential packages will be removed.\n"
 "This should NOT be done unless you know exactly what you are doing!"
 msgstr ""
-"УВАГА: Наступні важливі пакунки будуть вилучені.\n"
-"НЕ РОБІТЬ цього, якщо ви НЕ уявляєте собі всі можливі наслідки!"
+"УВАГА: Наступні критично важливі пакунки будуть видалені.\n"
+"Цього НЕ СЛІД робити, якщо ви точно не знаєте, що робите!"
 
 #: apt-private/private-output.cc
 msgid "Summary:"
-msgstr ""
+msgstr "Підсумок:"
 
 #: apt-private/private-output.cc
 #, c-format
@@ -2590,10 +2592,9 @@ msgid "%lu upgraded, %lu newly installed, "
 msgstr "оновлено %lu, встановлено %lu нових, "
 
 #: apt-private/private-output.cc
-#, fuzzy, c-format
-#| msgid "Installing %s"
+#, c-format
 msgid "Upgrading: %lu, Installing: %lu, "
-msgstr "Встановлюється %s"
+msgstr "Оновлення: %lu, Встановлення: %lu, "
 
 #: apt-private/private-output.cc
 #, c-format
@@ -2601,21 +2602,19 @@ msgid "%lu reinstalled, "
 msgstr "%lu перевстановлено, "
 
 #: apt-private/private-output.cc
-#, fuzzy, c-format
-#| msgid "Installing %s"
+#, c-format
 msgid "Reinstalling: %lu, "
-msgstr "Встановлюється %s"
+msgstr "Перевстановлення: %lu, "
 
 #: apt-private/private-output.cc
 #, c-format
 msgid "%lu downgraded, "
-msgstr "%lu замінено на старіші версії, "
+msgstr "%lu замінено на попередні версії, "
 
 #: apt-private/private-output.cc
-#, fuzzy, c-format
-#| msgid "Downloading %s %s"
+#, c-format
 msgid "Downgrading: %lu, "
-msgstr "Завантаження %s %s"
+msgstr "Заміна на попередні версії: %lu, "
 
 #: apt-private/private-output.cc
 #, c-format
@@ -2625,12 +2624,12 @@ msgstr "%lu відмічено для видалення і %lu не оновл�
 #: apt-private/private-output.cc
 #, c-format
 msgid "Removing: %lu, Not Upgrading: %lu\n"
-msgstr ""
+msgstr "Видалення: %lu, Не оновлюються: %lu\n"
 
 #: apt-private/private-output.cc
 #, c-format
 msgid "%lu not fully installed or removed.\n"
-msgstr "не встановлено(видалено) до кінця %lu пакунків.\n"
+msgstr "%lu не повністю встановлено або видалено.\n"
 
 #. TRANSLATOR: Yes/No question help-text: defaulting to Y[es]
 #. e.g. "Do you want to continue? [Y/n] "
@@ -2638,7 +2637,7 @@ msgstr "не встановлено(видалено) до кінця %lu пак
 #. YESEXPR/NOEXPR defined in your l10n.
 #: apt-private/private-output.cc
 msgid "[Y/n]"
-msgstr ""
+msgstr "[Y/n] (Y = так, n = ні)"
 
 #. TRANSLATOR: Yes/No question help-text: defaulting to N[o]
 #. e.g. "Should this file be removed? [y/N] "
@@ -2646,25 +2645,25 @@ msgstr ""
 #. YESEXPR/NOEXPR defined in your l10n.
 #: apt-private/private-output.cc
 msgid "[y/N]"
-msgstr ""
+msgstr "[y/N] (y = так, N = ні)"
 
 #. TRANSLATOR: "Yes" answer printed for a yes/no question if --assume-yes is set
 #: apt-private/private-output.cc
 msgid "Y"
-msgstr ""
+msgstr "Y (Y = так)"
 
 #. TRANSLATOR: "No" answer printed for a yes/no question if --assume-no is set
 #: apt-private/private-output.cc apt-private/private-sources.cc
 msgid "N"
-msgstr ""
+msgstr "N (N = ні)"
 
 #: apt-private/private-search.cc
 msgid "You must give at least one search pattern"
-msgstr "Ви повинні задати не менше одного шаблону пошуку"
+msgstr "Ви повинні вказати принаймні один шаблон пошуку"
 
 #: apt-private/private-search.cc
 msgid "Full Text Search"
-msgstr ""
+msgstr "Повнотекстовий пошук"
 
 #: apt-private/private-show.cc
 #, c-format
@@ -2672,31 +2671,39 @@ msgid "There is %i additional record. Please use the '-a' switch to see it"
 msgid_plural ""
 "There are %i additional records. Please use the '-a' switch to see them."
 msgstr[0] ""
+"Є ще %i запис. Будь ласка, скористайтеся параметром '-a', щоб переглянути "
+"його"
 msgstr[1] ""
+"Є ще %i записи. Будь ласка, скористайтеся параметром '-a', щоб переглянути "
+"їх."
 msgstr[2] ""
+"Є ще %i записів. Будь ласка, скористайтеся параметром '-a', щоб переглянути "
+"їх."
 
 #: apt-private/private-show.cc
 msgid "not a real package (virtual)"
-msgstr ""
+msgstr "не справжній пакунок (віртуальний)"
 
 #: apt-private/private-show.cc
 msgid "Package files:"
-msgstr "Переліки пакунків:"
+msgstr "Файли пакунків:"
 
 #: apt-private/private-show.cc
 msgid "Cache is out of sync, can't x-ref a package file"
-msgstr "Кеш не синхронізований, неможливо знайти посилання на перелік пакунків"
+msgstr ""
+"Кеш не синхронізований, неможливо зробити перехресне посилання на файл "
+"пакунка"
 
 #. Show any packages have explicit pins
 #: apt-private/private-show.cc
 msgid "Pinned packages:"
-msgstr "Зафіксовані пакунки:"
+msgstr "Закріплені пакунки:"
 
 #. Print the package name and the version we are forcing to
 #: apt-private/private-show.cc
 #, c-format
 msgid "%s -> %s with priority %d\n"
-msgstr ""
+msgstr "%s -> %s з пріоритетом %d\n"
 
 #: apt-private/private-show.cc
 msgid "  Installed: "
@@ -2708,7 +2715,7 @@ msgstr "  Кандидат: "
 
 #: apt-private/private-show.cc
 msgid "(none)"
-msgstr "(відсутній)"
+msgstr "(немає)"
 
 #. Show the priority tables
 #: apt-private/private-show.cc
@@ -2717,43 +2724,41 @@ msgstr "  Таблиця версій:"
 
 #: apt-private/private-show.cc
 msgid "phased"
-msgstr ""
+msgstr "поетапний"
 
 #: apt-private/private-source.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Can not find a package for architecture '%s'"
-msgstr "Неможливо знайти ніякий пакунок через рег.вираз '%s'"
+msgstr "Не вдається знайти пакунок для архітектури '%s'"
 
 #: apt-private/private-source.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Can not find a package '%s' with version '%s'"
-msgstr "Неможливо знайти ніякий пакунок через рег.вираз '%s'"
+msgstr "Не вдається знайти пакунок '%s' з версією '%s'"
 
 #: apt-private/private-source.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Can not find a package '%s' with release '%s'"
-msgstr "Неможливо знайти ніякий пакунок через рег.вираз '%s'"
+msgstr "Не вдається знайти пакунок '%s' з випуском '%s'"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Picking '%s' as source package instead of '%s'\n"
-msgstr "Обираю '%s' як пакунок вихідних текстів, замість '%s'\n"
+msgstr "Вибір '%s' як вихідного пакунка замість '%s'\n"
 
 #: apt-private/private-source.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Can not find version '%s' of package '%s'"
-msgstr "Ігнорувати недоступну версію '%s' пакунку '%s'"
+msgstr "Не вдається знайти версію '%s' пакунка '%s'"
 
 #: apt-private/private-source.cc
 msgid "Must specify at least one package to fetch source for"
-msgstr ""
-"Вкажіть як мінімум один пакунок, для якого необхідно завантажити вихідні "
-"тексти"
+msgstr "Потрібно вказати принаймні один пакунок для отримання вихідних кодів"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Unable to find a source package for %s"
-msgstr "Неможливо знайти пакунок з вихідними текстами для %s"
+msgstr "Не вдалося знайти вихідний пакунок для %s"
 
 #: apt-private/private-source.cc
 #, c-format
@@ -2761,7 +2766,8 @@ msgid ""
 "NOTICE: '%s' packaging is maintained in the '%s' version control system at:\n"
 "%s\n"
 msgstr ""
-"УВАГА: Пакування '%s' відбувається в системі контролю версій '%s' на:\n"
+"УВАГА: супровід пакунка ‘%s’ ведеться у системі контролю версій ‘%s’ за "
+"адресою:\n"
 "%s\n"
 
 #: apt-private/private-source.cc
@@ -2771,43 +2777,42 @@ msgid ""
 "%s\n"
 "to retrieve the latest (possibly unreleased) updates to the package.\n"
 msgstr ""
-"Будь-ласка використовуйте:\n"
+"Будь ласка, скористайтеся:\n"
 "%s\n"
-"щоб отримати найновіші (потенційно не випущені) оновлення до пакунку.\n"
+"для отримання останніх (можливо, невипущених) оновлень пакунку.\n"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Skipping already downloaded file '%s'\n"
-msgstr "Пропускаємо вже завантажений файл '%s'\n"
+msgstr "Пропускається вже завантажений файл '%s'\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement strings, so %sB will be correctly translate in e.g. 1,5 MB
 #: apt-private/private-source.cc
 #, c-format
 msgid "Need to get %sB/%sB of source archives.\n"
-msgstr "Необхідно завантажити %sB/%sB з архівів вихідних текстів.\n"
+msgstr "Потрібно отримати %sб/%sб архівів із вихідними кодами.\n"
 
 #. TRANSLATOR: The required space between number and unit is already included
 #. in the replacement string, so %sB will be correctly translate in e.g. 1,5 MB
 #: apt-private/private-source.cc
 #, c-format
 msgid "Need to get %sB of source archives.\n"
-msgstr "Потрібно завантажити %sB архівів з вихідними текстами.\n"
+msgstr "Потрібно отримати %sб архівів з вихідними кодами.\n"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Fetch source %s\n"
-msgstr "Завантаження вихідних текстів %s\n"
+msgstr "Отримання вихідних кодів %s\n"
 
 #: apt-private/private-source.cc
 msgid "Failed to fetch some archives."
-msgstr "Деякі архіви не вдалося завантажити."
+msgstr "Не вдалося отримати деякі архіви."
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Skipping unpack of already unpacked source in %s\n"
-msgstr ""
-"Пропускається розпакування вихідних текстів, тому що вже розпаковано в %s\n"
+msgstr "Пропускається розпакування вже розпакованого вихідного коду в %s\n"
 
 #: apt-private/private-source.cc
 #, c-format
@@ -2816,22 +2821,22 @@ msgstr "Команда розпакування '%s' завершилася не
 
 #: apt-private/private-source.cc
 msgid "Check if the 'dpkg-dev' package is installed.\n"
-msgstr "Перевірте, чи встановлений пакунок 'dpkg-dev'.\n"
+msgstr "Перевірте, чи встановлено пакунок 'dpkg-dev'.\n"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Build command '%s' failed.\n"
-msgstr "Команда побудови '%s' закінчилася невдало.\n"
+msgstr "Команда збірки '%s' закінчилася невдало.\n"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Unable to get build-dependency information for %s"
-msgstr "Неможливо одержати інформацію про залежності для побудови %s"
+msgstr "Не вдається отримати інформацію про залежності збірки для %s"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "%s has no build depends.\n"
-msgstr "%s не має залежностей для побудови.\n"
+msgstr "%s не має залежностей збірки.\n"
 
 #: apt-private/private-source.cc
 #, c-format
@@ -2839,58 +2844,63 @@ msgid ""
 "No architecture information available for %s. See apt.conf(5) "
 "APT::Architectures for setup"
 msgstr ""
-"Відсутня інформація про архітектуру для %s. Дивись apt.conf(5) "
-"APT::Архітектури для налащтування"
+"Інформація про архітектуру для %s недоступна. Див. apt.conf(5) "
+"APT::Architectures для налаштування"
 
 #: apt-private/private-source.cc
 msgid "Must specify at least one package to check builddeps for"
 msgstr ""
-"Для перевірки залежностей для побудови необхідно вказати як мінімум один "
-"пакунок"
+"Потрібно вказати принаймні один пакунок для перевірки залежностей збірки"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid ""
 "Invalid operator '%c' at offset %d, did you mean '%c%c' or '%c='? - in: %s"
 msgstr ""
+"Недійсний оператор '%c' на позиції %d, ви мали на увазі '%c%c' чи '%c='? - "
+"у: %s"
 
 #: apt-private/private-source.cc
 #, c-format
 msgid "Note, using directory '%s' to get the build dependencies\n"
 msgstr ""
+"Зверніть увагу, що для отримання залежностей збірки використовується каталог "
+"'%s'\n"
 
 #: apt-private/private-source.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Note, using file '%s' to get the build dependencies\n"
-msgstr "Обробка залежностей для побудови закінчилася невдало"
+msgstr ""
+"Зверніть увагу, що для отримання залежностей збірки використовується файл "
+"'%s'\n"
 
 #: apt-private/private-source.cc
 msgid "Failed to process build dependencies"
-msgstr "Обробка залежностей для побудови закінчилася невдало"
+msgstr "Не вдалося обробити залежності збірки"
 
 #: apt-private/private-sources.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to parse %s. Edit again? "
-msgstr "Не вдалося перейменувати %s на %s"
+msgstr "Не вдалося проаналізувати %s. Редагувати ще раз? "
 
 #: apt-private/private-sources.cc
 #, c-format
 msgid "Your '%s' file changed, please run 'apt-get update'.\n"
-msgstr ""
+msgstr "Ваш файл '%s' змінився, будь ласка, виконайте 'apt-get update'.\n"
 
 #: apt-private/private-sources.cc
 #, c-format
 msgid "Rewrite %zu sources?"
-msgstr ""
+msgstr "Переписати вихідні коди %zu?"
 
 #: apt-private/private-unmet.cc
 #, c-format
 msgid "Package %s version %s has an unmet dep:\n"
-msgstr "Пакунок %s версії %s має незадоволену залежність:\n"
+msgstr "Пакунок %s версії %s має невиконану залежність:\n"
 
 #: apt-private/private-update.cc
 msgid "The update command takes no arguments"
-msgstr "Команді update не потрібні аргументи"
+msgstr "Команда update не приймає аргументів"
 
 #. TRANSLATOR: the first two are manpage references, the last the URI from a sources.list
 #: apt-private/private-update.cc
@@ -2899,37 +2909,46 @@ msgid ""
 "Usage of %s should be preferred over embedding login information directly in "
 "the %s entry for '%s'"
 msgstr ""
+"Краще використовуйте %s замість вбудовування інформації для входу "
+"безпосередньо в запис %s для '%s'"
 
 #. TRANSLATOR: the first is manpage reference, the last the URI from a sources.list
 #: apt-private/private-update.cc
 #, c-format
 msgid "The %s entry for '%s' should be upgraded to deb822 .sources"
-msgstr ""
+msgstr "Запис %s для '%s' слід оновити до deb822 .sources"
 
 #. TRANSLATOR: the first is manpage reference, the last the URI from a sources.list
 #: apt-private/private-update.cc
 #, c-format
 msgid "Missing Signed-By in the %s entry for '%s'"
-msgstr ""
+msgstr "Відсутній параметр Signed-By у записі %s для ‘%s’"
 
 #: apt-private/private-update.cc
 msgid ""
 "Consider migrating all sources.list(5) entries to the deb822 .sources format"
 msgstr ""
+"Розгляньте можливість перенесення всіх записів sources.list(5) у формат "
+"deb822 .sources"
 
 #: apt-private/private-update.cc
 msgid ""
 "The deb822 .sources format supports both embedded as well as external "
 "OpenPGP keys"
 msgstr ""
+"Формат deb822 .sources підтримує як вбудовані, так і зовнішні ключі OpenPGP"
 
 #: apt-private/private-update.cc
 msgid "See apt-secure(8) for best practices in configuring repository signing."
 msgstr ""
+"Дивіться apt-secure(8) для отримання інформації про найкращі практики "
+"налаштування підпису репозиторію."
 
 #: apt-private/private-update.cc
 msgid "Some sources can be modernized. Run 'apt modernize-sources' to do so."
 msgstr ""
+"Деякі джерела можна модернізувати. Виконайте ‘apt modernize-sources’, щоб це "
+"зробити."
 
 #: apt-private/private-update.cc
 #, c-format
@@ -2937,17 +2956,23 @@ msgid "%i package can be upgraded. Run 'apt list --upgradable' to see it.\n"
 msgid_plural ""
 "%i packages can be upgraded. Run 'apt list --upgradable' to see them.\n"
 msgstr[0] ""
+"%i пакунок можна оновити. Щоб побачити його, виконайте команду 'apt list --"
+"upgradable'.\n"
 msgstr[1] ""
+"%i пакунки можна оновити. Щоб побачити їх, виконайте команду 'apt list --"
+"upgradable'.\n"
 msgstr[2] ""
+"%i пакунків можна оновити. Щоб побачити їх, виконайте команду 'apt list --"
+"upgradable'.\n"
 
 #: apt-private/private-update.cc
 msgid "All packages are up to date."
-msgstr ""
+msgstr "Усі пакунки оновлені."
 
 #: cmdline/apt-cache.cc cmdline/apt-mark.cc
-#, fuzzy, c-format
+#, c-format
 msgid "%s does not take any arguments"
-msgstr "Команді update не потрібні аргументи"
+msgstr "%s не приймає аргументів"
 
 #: cmdline/apt-cache.cc
 msgid "Total package names: "
@@ -2959,15 +2984,15 @@ msgstr "Всього структур пакунків: "
 
 #: cmdline/apt-cache.cc
 msgid "  Normal packages: "
-msgstr "  Нормальних пакунків: "
+msgstr "  Звичайних пакунків: "
 
 #: cmdline/apt-cache.cc
 msgid "  Pure virtual packages: "
-msgstr "  Цілком віртуальних пакунків: "
+msgstr "  Чисто віртуальних пакунків: "
 
 #: cmdline/apt-cache.cc
 msgid "  Single virtual packages: "
-msgstr "  Окремих віртуальних пакунків: "
+msgstr "  Одинарних віртуальних пакунків: "
 
 #: cmdline/apt-cache.cc
 msgid "  Mixed virtual packages: "
@@ -2978,10 +3003,8 @@ msgid "  Missing: "
 msgstr "  Відсутні: "
 
 #: cmdline/apt-cache.cc
-#, fuzzy
-#| msgid "Total distinct versions: "
 msgid "Total distinct source versions: "
-msgstr "Всього унікальних версій: "
+msgstr "Усього унікальних версій вихідних пакунків: "
 
 #: cmdline/apt-cache.cc
 msgid "Total distinct versions: "
@@ -2997,33 +3020,33 @@ msgstr "Всього залежностей: "
 
 #: cmdline/apt-cache.cc
 msgid "Total ver/file relations: "
-msgstr "Всього відносин Версія/Файл: "
+msgstr "Усього зв’язків версія/файл: "
 
 #: cmdline/apt-cache.cc
 msgid "Total Desc/File relations: "
-msgstr "Всього відносин Опис/Файл: "
+msgstr "Усього зв’язків опис/файл: "
 
 #: cmdline/apt-cache.cc
-#, fuzzy
 msgid "Total Provides mappings: "
-msgstr "Всього карт 'Provides': "
+msgstr "Загальна кількість відповідностей Provides: "
 
 #: cmdline/apt-cache.cc
 msgid "Total globbed strings: "
-msgstr "Всього відфільтрованих (globbed) рядків: "
+msgstr "Усього рядків, зіставлених за шаблоном: "
 
 #: cmdline/apt-cache.cc
-#, fuzzy
 msgid "Total slack space: "
-msgstr "Порожнього місця в кеші: "
+msgstr "Загальний обсяг невикористаного простору в блоках: "
 
 #: cmdline/apt-cache.cc
 msgid "Total space accounted for: "
-msgstr "Загальний простір полічений для: "
+msgstr "Загальний обсяг врахованого простору: "
 
 #: cmdline/apt-cache.cc
 msgid "This command is deprecated. Please use 'apt-mark showauto' instead."
-msgstr "Ця команда є застарілою. Будь-ласка використовуйте 'apt-mark showauto'"
+msgstr ""
+"Ця команда застаріла. Будь ласка, використовуйте замість неї 'apt-mark "
+"showauto'."
 
 #: cmdline/apt-cache.cc
 msgid ""
@@ -3037,48 +3060,57 @@ msgid ""
 "too long ago, but in exchange apt-cache works independently of the\n"
 "availability of the configured sources (e.g. offline).\n"
 msgstr ""
+"Використання: apt-cache [опції] команда\n"
+"       apt-cache [опції] show пак1 [пак2 ...]\n"
+"\n"
+"apt-cache запитує та показує доступну інформацію про встановлені\n"
+"та встановлювані пакунки. Він працює виключно з даними, отриманими\n"
+"в локальний кеш за допомогою команди 'update' напр. apt-get. Тому\n"
+"показана інформація може бути застарілою, якщо останнє оновлення\n"
+"було занадто давно, але натомість apt-cache працює незалежно від\n"
+"доступності налаштованих джерел (наприклад, оффлайн).\n"
 
 #: cmdline/apt-cache.cc
 msgid "Show source records"
-msgstr "показати інформацію про вихідний текст (source)"
+msgstr "Показати записи джерел"
 
 #: cmdline/apt-cache.cc
 msgid "Search the package list for a regex pattern"
-msgstr "знайти пакунки, назва яких задовольняє регулярний вираз"
+msgstr "Пошук у списку пакунків за шаблоном регулярного виразу"
 
 #: cmdline/apt-cache.cc
 msgid "Show raw dependency information for a package"
-msgstr "показати інформацію про залежності пакунка"
+msgstr "Показати необроблену інформацію про залежності для пакунка"
 
 #: cmdline/apt-cache.cc
 msgid "Show reverse dependency information for a package"
-msgstr "показати інформацію про зворотні залежності пакунка"
+msgstr "Показати інформацію про зворотну залежність для пакунка"
 
 #: cmdline/apt-cache.cc
 msgid "Show a readable record for the package"
-msgstr "показати інформацію про пакунок в зрозумілій формі"
+msgstr "Показати читабельний запис для пакунка"
 
 #: cmdline/apt-cache.cc
 msgid "List the names of all packages in the system"
-msgstr "показати імена всіх пакунків у системі"
+msgstr "Перелічити назви всіх пакунків у системі"
 
 #: cmdline/apt-cache.cc
 msgid "Show policy settings"
-msgstr "показати поточну політику"
+msgstr "Показати налаштування політики"
 
 #: cmdline/apt-cdrom.cc
 msgid "Please provide a name for this Disc, such as 'Debian 5.0.3 Disk 1'"
-msgstr "Задайте назву для цього Диска, наприклад 'Debian 5.0.3 Disk 1'"
+msgstr ""
+"Будь ласка, вкажіть назву цього диска, наприклад, 'Debian 5.0.3 Диск 1'"
 
 #: cmdline/apt-cdrom.cc
-#, fuzzy
 msgid "Please insert a Disc in the drive and press [Enter]"
-msgstr "Будь-ласка, вставте Диск у пристрій і натисніть Enter"
+msgstr "Вставте диск у дисковод і натисніть [Enter]"
 
 #: cmdline/apt-cdrom.cc
 #, c-format
 msgid "Failed to mount '%s' to '%s'"
-msgstr "Не вдалося під'єднати '%s' до '%s'"
+msgstr "Не вдалося змонтувати '%s' на '%s'"
 
 #: cmdline/apt-cdrom.cc
 msgid ""
@@ -3087,10 +3119,14 @@ msgid ""
 "See 'man apt-cdrom' for more information about the CD-ROM auto-detection and "
 "mount point."
 msgstr ""
+"Не вдалося автоматично визначити або знайти CD-ROM за допомогою типової\n"
+"точки монтування. Ви можете спробувати параметр --cdrom, щоб встановити\n"
+"точку монтування CD-ROM. Див. 'man apt-cdrom' для отримання додаткової\n"
+"інформації про автоматичне визначення CD-ROM та точку монтування."
 
 #: cmdline/apt-cdrom.cc
 msgid "Repeat this process for the rest of the CDs in your set."
-msgstr "Повторіть цей процес для решти CD з вашого набору."
+msgstr "Повторіть цей процес для решти CD з вашого комплекту."
 
 #: cmdline/apt-cdrom.cc
 msgid ""
@@ -3100,13 +3136,18 @@ msgid ""
 "media types as package sources to APT. The mount point and device\n"
 "information is taken from apt.conf(5), udev(7) and fstab(5).\n"
 msgstr ""
+"Використання: apt-cdrom [опції] команда\n"
+"\n"
+"Команда apt-cdrom використовується для додавання CD-ROM, USB-накопичувачів\n"
+"та інших знімних типів носіїв як джерел пакунків до APT. Інформація про "
+"точку\n"
+"монтування та пристрій береться з apt.conf(5), udev(7) та fstab(5).\n"
 
 #: cmdline/apt-config.cc
 msgid "Arguments not in pairs"
 msgstr "Аргументи не в парах"
 
 #: cmdline/apt-config.cc
-#, fuzzy
 msgid ""
 "Usage: apt-config [options] command\n"
 "\n"
@@ -3115,15 +3156,17 @@ msgid ""
 msgstr ""
 "Використання: apt-config [опції] команда\n"
 "\n"
-"apt-config - простий інструмент для зчитування конфігураційного файла APT\n"
+"apt-config - це інтерфейс до налаштувань конфігурації, що використовуються\n"
+"всіма інструментами APT, призначеними головним чином для налагодження\n"
+"та написання сценаріїв оболонки.\n"
 
 #: cmdline/apt-config.cc
 msgid "get configuration values via shell evaluation"
-msgstr ""
+msgstr "отримати значення конфігурації через виконання оболонки"
 
 #: cmdline/apt-config.cc
 msgid "show the active configuration setting"
-msgstr ""
+msgstr "показати активний параметр конфігурації"
 
 #: cmdline/apt-dump-solver.cc
 msgid ""
@@ -3132,9 +3175,12 @@ msgid ""
 "apt-dump-solver is an interface to store an EDSP scenario in\n"
 "a file and optionally forwards it to another solver.\n"
 msgstr ""
+"Використання: apt-dump-solver\n"
+"\n"
+"apt-dump-solver - це інтерфейс для зберігання сценарію\n"
+"EDSP у файлі та, за бажанням, пересилання іншому розв'язувачу.\n"
 
 #: cmdline/apt-extracttemplates.cc
-#, fuzzy
 msgid ""
 "Usage: apt-extracttemplates file1 [file2 ...]\n"
 "\n"
@@ -3142,25 +3188,20 @@ msgid ""
 "from debian packages. It is used mainly by debconf(1) to prompt for\n"
 "configuration questions before installation of packages.\n"
 msgstr ""
-"Використання: apt-extracttemplates file1 [file2 ...]\n"
+"Використання: apt-extracttemplates файл1 [файл2 ...]\n"
 "\n"
-"apt-extracttemplates витягує з пакунків Debian конфігураційні скрипти\n"
-"і файли-шаблони\n"
-"\n"
-"Опції:\n"
-"  -h   Цей текст\n"
-"  -t   Встановити директорію для тимчасових файлів\n"
-"  -c=? Читати зазначений конфігураційний файл\n"
-"  -o=? Вказати довільну опцію, наприклад, -o dir::cache=/tmp\n"
+"apt-extracttemplates використовується для виокремлення файлів конфігурації\n"
+"та шаблонів із пакунків Debian. Він використовується в основному debconf(1)\n"
+"для запиту на налаштування перед встановленням пакунків.\n"
 
 #: cmdline/apt-extracttemplates.cc
 msgid "Cannot get debconf version. Is debconf installed?"
-msgstr "Неможливо визначити версію debconf. Він встановлений?"
+msgstr "Не вдається отримати версію debconf. debconf встановлено?"
 
 #: cmdline/apt-get.cc
 #, c-format
 msgid "Couldn't find package %s"
-msgstr "Не можу знайти пакунок %s"
+msgstr "Не вдалося знайти пакунок %s"
 
 #: cmdline/apt-get.cc cmdline/apt-mark.cc
 #, c-format
@@ -3177,14 +3218,13 @@ msgstr ""
 
 #: cmdline/apt-get.cc
 msgid "Internal error, problem resolver broke stuff"
-msgstr "Внутрішня помилка, вирішувач проблем щось поламав"
+msgstr "Внутрішня помилка, засіб вирішення проблем зламав пакунки"
 
 #: cmdline/apt-get.cc
 msgid "Supported modules:"
 msgstr "Підтримувані модулі:"
 
 #: cmdline/apt-get.cc
-#, fuzzy
 msgid ""
 "Usage: apt-get [options] command\n"
 "       apt-get [options] install|remove pkg1 [pkg2 ...]\n"
@@ -3196,107 +3236,98 @@ msgid ""
 "with their dependencies.\n"
 msgstr ""
 "Використання: apt-get [опції] команда\n"
-"               apt-get [опції] install|remove пакунок1 [пкн2 ...]\n"
-"               apt-get [опції] source пакунок1 [пкн2 ...]\n"
+"       apt-get [опції] install|remove пак1 [пак2 ...]\n"
+"       apt-get [опції] source пак1 [пак2 ...]\n"
 "\n"
-"apt-get - простий інтерфейс командного рядка для завантаження й\n"
-"встановлення пакунків. Найбільш часто використовувані команди - update\n"
-"і install.\n"
+"apt-get — це інтерфейс командного рядка для отримання пакунків\n"
+"та інформації про них з автентифікованих джерел, а також\n"
+"для встановлення, оновлення та видалення пакунків разом\n"
+"з їхніми залежностями.\n"
 
 #: cmdline/apt-get.cc
 msgid "Retrieve new lists of packages"
-msgstr "завантажити нові переліки пакунків"
+msgstr "Отримати нові списки пакунків"
 
 #: cmdline/apt-get.cc
 msgid "Perform an upgrade"
-msgstr "виконати оновлення пакунків"
+msgstr "Виконати оновлення"
 
 #: cmdline/apt-get.cc
 msgid "Install new packages (pkg is libc6 not libc6.deb)"
-msgstr ""
-"встановити нові пакунки (назва пакунка вказується як libc6, а не libc6.deb)"
+msgstr "Встановити нові пакунки (пак - це libc6, а не libc6.deb)"
 
 #: cmdline/apt-get.cc
-#, fuzzy
-#| msgid "Install new packages (pkg is libc6 not libc6.deb)"
 msgid "Reinstall packages (pkg is libc6 not libc6.deb)"
-msgstr ""
-"встановити нові пакунки (назва пакунка вказується як libc6, а не libc6.deb)"
+msgstr "Перевстановити нові пакунки (пак - це libc6, а не libc6.deb)"
 
 #: cmdline/apt-get.cc
 msgid "Remove packages"
-msgstr "видалити пакунки"
+msgstr "Видалити пакунки"
 
 #: cmdline/apt-get.cc
 msgid "Remove packages and config files"
-msgstr "видалити пакунки разом з іхніми конфігураційними файлами"
+msgstr "Видалити пакунки та файли конфігурації"
 
 #: cmdline/apt-get.cc
 msgid "Remove automatically all unused packages"
-msgstr "видалити автоматично усі пакунки, що не використовуються"
+msgstr "Автоматично видаляти всі невикористовувані пакунки"
 
 #: cmdline/apt-get.cc
 msgid "Distribution upgrade, see apt-get(8)"
-msgstr "оновити всю систему, докладніше в apt-get(8)"
+msgstr "Оновлення дистрибутива, див. apt-get(8)"
 
 #: cmdline/apt-get.cc
 msgid "Follow dselect selections"
-msgstr "керуватися вибором, зробленим у dselect"
+msgstr "Дотримуйся вибору dselect"
 
 #: cmdline/apt-get.cc
 msgid "Configure build-dependencies for source packages"
-msgstr ""
-"завантажити все необхідне для побудови зазначеного пакунку з вихідних текстів"
+msgstr "Налаштувати залежності для збирання вихідних пакунків"
 
 #: cmdline/apt-get.cc
-#, fuzzy
-#| msgid "Building dependency tree"
 msgid "Satisfy dependency strings"
-msgstr "Побудова дерева залежностей"
+msgstr "Забезпечення рядків залежностей"
 
 #: cmdline/apt-get.cc
 msgid "Erase downloaded archive files"
-msgstr "видалити завантажені архіви"
+msgstr "Видалити завантажені архівні файли"
 
 #: cmdline/apt-get.cc
 msgid "Erase old downloaded archive files"
-msgstr "видалити старі завантажені архіви"
+msgstr "Видалити старі завантажені архівні файли"
 
 #: cmdline/apt-get.cc
 msgid "Verify that there are no broken dependencies"
-msgstr "перевірити наявність порушених залежностей"
+msgstr "Перевірити відсутність пошкоджених залежностей"
 
 #: cmdline/apt-get.cc
 msgid "Download source archives"
-msgstr "завантажити архіви з вихідними текстами"
+msgstr "Завантажити архіви вихідних кодів"
 
 #: cmdline/apt-get.cc
 msgid "Download the binary package into the current directory"
-msgstr "завантажити двійковий пакунок у поточну директорію"
+msgstr "Завантажити двійковий пакунок у поточний каталог"
 
 #: cmdline/apt-get.cc
 msgid "Download and display the changelog for the given package"
-msgstr "завантажити і показати журнал змін для визначеного пакунку"
+msgstr "Завантажити та показати журнал змін для заданого пакунку"
 
 #: cmdline/apt-helper.cc
 msgid "Need one URL as argument"
-msgstr ""
+msgstr "Потрібна одна URL-адреса як аргумент"
 
 #: cmdline/apt-helper.cc
-#, fuzzy
 msgid "Must specify at least one pair url/filename"
-msgstr ""
-"Вкажіть як мінімум один пакунок, для якого необхідно завантажити вихідні "
-"тексти"
+msgstr "Потрібно вказати принаймні одну пару URL/ім'я файлу"
 
 #: cmdline/apt-helper.cc
 msgid "Download Failed"
-msgstr ""
+msgstr "Завантаження не вдалося"
 
 #: cmdline/apt-helper.cc
 #, c-format
 msgid "GetSrvRec failed for %s"
-msgstr ""
+msgstr "Не вдалося виконати GetSrvRec для %s"
 
 #: cmdline/apt-helper.cc
 msgid ""
@@ -3307,43 +3338,48 @@ msgid ""
 "apt-helper bundles a variety of commands for shell scripts to use\n"
 "e.g. the same proxy configuration or acquire system as APT would.\n"
 msgstr ""
+"Використання: apt-helper [опції] команди\n"
+"       apt-helper [опції] cat-file файл ...\n"
+"       apt-helper [опції] download-file uri шлях-призначення\n"
+"\n"
+"apt-helper об'єднує різноманітні команди для використання скриптами "
+"оболонки,\n"
+"наприклад, ту саму конфігурацію проксі-сервера або систему отримання, що й "
+"APT.\n"
 
 #: cmdline/apt-helper.cc
 msgid "download the given uri to the target-path"
-msgstr ""
+msgstr "завантажити заданий uri до шляху призначення"
 
 #: cmdline/apt-helper.cc
 msgid "lookup a SRV record (e.g. _http._tcp.ftp.debian.org)"
-msgstr ""
+msgstr "пошук запису SRV (напр. _http._tcp.ftp.debian.org)"
 
 #: cmdline/apt-helper.cc
 msgid "concatenate files, with automatic decompression"
-msgstr ""
+msgstr "об'єднання файлів з автоматичною декомпресією"
 
 #: cmdline/apt-helper.cc
-#, fuzzy
-#| msgid "Problem hashing file"
 msgid "hash file"
-msgstr "Проблема хешування файла"
+msgstr "хеш-файл"
 
 #: cmdline/apt-helper.cc
 msgid "detect proxy using apt.conf"
-msgstr ""
+msgstr "виявлення проксі-сервера за допомогою apt.conf"
 
 #: cmdline/apt-helper.cc
 msgid "wait for system to be online"
-msgstr ""
+msgstr "зачекайте, поки система буде онлайн"
 
 #: cmdline/apt-helper.cc
 msgid "drop privileges before running given command"
-msgstr ""
+msgstr "скидання привілеїв перед виконанням заданої команди"
 
 #: cmdline/apt-helper.cc
 msgid "analyse a pattern"
-msgstr ""
+msgstr "аналіз шаблону"
 
 #: cmdline/apt-internal-planner.cc
-#, fuzzy
 msgid ""
 "Usage: apt-internal-planner\n"
 "\n"
@@ -3351,21 +3387,13 @@ msgid ""
 "installation planner for the APT family like an external one,\n"
 "for debugging or the like.\n"
 msgstr ""
-"Використання: apt-internal-solver\n"
+"Використання: apt-internal-planner\n"
 "\n"
-"apt-internal-solver це інтерфейс для використання поточного\n"
-"внутрішнього розв'язувача (як зовнішнього) для АРТ програм\n"
-"для дебагу чи інших цілей\n"
-"\n"
-"Опції:\n"
-"  -h     Цей текст допомоги.\n"
-"  -q     Виводити повідомлення, придатні для запису у файл журналу.\n"
-"          Не виводити індикатор прогресу\n"
-"  -c=? Читати зазначений конфігураційний файл\n"
-"  -o=? Вказати умовну опцію, наприклад, -o dir::cache=/tmp\n"
+"apt-internal-planner - це інтерфейс для використання поточного\n"
+"внутрішнього планувальника встановлення для сімейства APT\n"
+"як зовнішнього, для налагодження тощо.\n"
 
 #: cmdline/apt-internal-solver.cc
-#, fuzzy
 msgid ""
 "Usage: apt-internal-solver\n"
 "\n"
@@ -3375,21 +3403,14 @@ msgid ""
 msgstr ""
 "Використання: apt-internal-solver\n"
 "\n"
-"apt-internal-solver це інтерфейс для використання поточного\n"
-"внутрішнього розв'язувача (як зовнішнього) для АРТ програм\n"
-"для дебагу чи інших цілей\n"
-"\n"
-"Опції:\n"
-"  -h     Цей текст допомоги.\n"
-"  -q     Виводити повідомлення, придатні для запису у файл журналу.\n"
-"          Не виводити індикатор прогресу\n"
-"  -c=? Читати зазначений конфігураційний файл\n"
-"  -o=? Вказати умовну опцію, наприклад, -o dir::cache=/tmp\n"
+"apt-internal-solver — це інтерфейс для використання поточного\n"
+"внутрішнього засобу вирішення проблем для сімейства APT як\n"
+"зовнішнього, для налагодження чи чогось подібного.\n"
 
 #: cmdline/apt-mark.cc
 #, c-format
 msgid "%s can not be marked as it is not installed.\n"
-msgstr "%s не може бути позначений, тому що він не встановлений.\n"
+msgstr "%s неможливо позначити, оскільки він не встановлений.\n"
 
 #: cmdline/apt-mark.cc
 #, c-format
@@ -3403,13 +3424,11 @@ msgstr "%s вже був позначений, як автоматично вс�
 
 #: cmdline/apt-mark.cc
 msgid "No changes necessary"
-msgstr ""
+msgstr "Зміни не потрібні"
 
 #: cmdline/apt-mark.cc
-#, fuzzy
-#| msgid "The following NEW packages will be installed:"
 msgid "The following packages will be marked as automatically installed:"
-msgstr "НОВІ пакунки, які будуть встановлені:"
+msgstr "Наступні пакунки будуть позначені як автоматично встановлені:"
 
 #: cmdline/apt-mark.cc
 #, c-format
@@ -3438,20 +3457,19 @@ msgstr "Фіксацію для %s відмінено.\n"
 #: cmdline/apt-mark.cc
 #, c-format
 msgid "Selected %s for purge.\n"
-msgstr ""
+msgstr "Обрано %s для очищення.\n"
 
 #: cmdline/apt-mark.cc
 #, c-format
 msgid "Selected %s for removal.\n"
-msgstr ""
+msgstr "Обрано %s для видалення.\n"
 
 #: cmdline/apt-mark.cc
 #, c-format
 msgid "Selected %s for installation.\n"
-msgstr ""
+msgstr "Обрано %s для встановлення.\n"
 
 #: cmdline/apt-mark.cc
-#, fuzzy
 msgid ""
 "Usage: apt-mark [options] {auto|manual} pkg1 [pkg2 ...]\n"
 "\n"
@@ -3460,45 +3478,44 @@ msgid ""
 "manipulate the dpkg(1) selection states of packages, and to list\n"
 "all packages with or without a certain marking.\n"
 msgstr ""
-"Використання: apt-mark [опції] {auto|manual} пакунок1 [пакунок2 ...]\n"
+"Використання: apt-mark [опції] {auto|manual} пак1 [пак2 ...]\n"
 "\n"
-"apt-mark - це простий інтерфейс командного рядка для позначення\n"
-"пакунків як встановлені вручну, або автоматично. Він також уміє\n"
-"показувати позначки.\n"
+"apt-mark — це простий інтерфейс командного рядка для позначення\n"
+"пакунків як встановлених вручну або автоматично. Його також можна\n"
+"використовувати для керування станами вибору пакунків dpkg(1) та\n"
+"для перегляду всіх пакунків з певною позначкою або без неї.\n"
 
 #: cmdline/apt-mark.cc
 msgid "Mark the given packages as automatically installed"
-msgstr "позначити вказані пакунки як автоматично встановлені"
+msgstr "Позначити вказані пакунки як автоматично встановлені"
 
 #: cmdline/apt-mark.cc
 msgid "Mark the given packages as manually installed"
-msgstr "позначити вказані пакунки як встановлені вручну"
+msgstr "Позначити вказані пакунки як встановлені вручну"
 
 #: cmdline/apt-mark.cc
-#, fuzzy
-#| msgid "Mark the given packages as automatically installed"
 msgid "Mark all dependencies of meta packages as automatically installed."
-msgstr "позначити вказані пакунки як автоматично встановлені"
+msgstr "Позначити всі залежності метапакунків як автоматично встановлені."
 
 #: cmdline/apt-mark.cc
 msgid "Mark a package as held back"
-msgstr ""
+msgstr "Позначити пакунок як зафіксований"
 
 #: cmdline/apt-mark.cc
 msgid "Unset a package set as held back"
-msgstr ""
+msgstr "Зняти фіксування з пакунка"
 
 #: cmdline/apt-mark.cc
 msgid "Print the list of automatically installed packages"
-msgstr ""
+msgstr "Вивести список автоматично встановлених пакунків"
 
 #: cmdline/apt-mark.cc
 msgid "Print the list of manually installed packages"
-msgstr ""
+msgstr "Вивести список пакунків, встановлених вручну"
 
 #: cmdline/apt-mark.cc
 msgid "Print the list of packages on hold"
-msgstr ""
+msgstr "Вивести список зафіксованих пакунків"
 
 #: cmdline/apt-sortpkgs.cc
 msgid "Unknown package record!"
@@ -3512,6 +3529,11 @@ msgid ""
 "By default it sorts by binary package information, but the -s option\n"
 "can be used to switch to source package ordering instead.\n"
 msgstr ""
+"Використання: apt-sortpkgs [опція] файл1 [файл2 ...]\n"
+"\n"
+"apt-sortpkgs - це простий інструмент для сортування файлів інформації про\n"
+"пакунки. Типово він сортує за двійковою інформацією про пакунки,\n"
+"але параметр -s перемикає на сортування за вихідними пакунками.\n"
 
 #: cmdline/apt.cc
 msgid ""
@@ -3523,132 +3545,126 @@ msgid ""
 "like apt-get and apt-cache, but enables options more suitable for\n"
 "interactive use by default.\n"
 msgstr ""
+"Використання: apt [опції] команда\n"
+"\n"
+"apt — це менеджер пакунків командного рядка, який надає команди для пошуку,\n"
+"керування та запиту інформації про пакунки. Він забезпечує ту саму\n"
+"функціональність, що й спеціалізовані інструменти APT, такі як apt-get та\n"
+"apt-cache, але типово включає опції, більш придатні для інтерактивного\n"
+"використання.\n"
 
 #. query
 #: cmdline/apt.cc
 msgid "list packages based on package names"
-msgstr ""
+msgstr "список пакунків на основі імен пакунків"
 
 #: cmdline/apt.cc
-#, fuzzy
 msgid "search in package descriptions"
-msgstr "Зчитування переліків пакунків"
+msgstr "пошук в описах пакунків"
 
 #: cmdline/apt.cc
 msgid "show package details"
-msgstr ""
+msgstr "показати подробиці пакунка"
 
 #. package stuff
 #: cmdline/apt.cc
-#, fuzzy
 msgid "install packages"
-msgstr "Зафіксовані пакунки:"
+msgstr "встановити пакунки"
 
 #: cmdline/apt.cc
-#, fuzzy
 msgid "reinstall packages"
-msgstr "Зафіксовані пакунки:"
+msgstr "перевстановити пакунки"
 
 #: cmdline/apt.cc
-#, fuzzy
 msgid "remove packages"
-msgstr "Зламані пакунки"
+msgstr "видалити пакунки"
 
 #: cmdline/apt.cc
-#, fuzzy
-#| msgid "Remove automatically all unused packages"
 msgid "automatically remove all unused packages"
-msgstr "видалити автоматично усі пакунки, що не використовуються"
+msgstr "автоматично видалити усі пакунки, що не використовуються"
 
 #. system wide stuff
 #: cmdline/apt.cc
-#, fuzzy
 msgid "update list of available packages"
-msgstr "але це віртуальний пакунок"
+msgstr "оновити список доступних пакунків"
 
 #: cmdline/apt.cc
 msgid "upgrade the system by installing/upgrading packages"
-msgstr ""
+msgstr "оновити систему, встановивши/оновивши пакунки"
 
 #: cmdline/apt.cc
 msgid "upgrade the system by removing/installing/upgrading packages"
-msgstr ""
+msgstr "оновити систему шляхом видалення/встановлення/оновлення пакунків"
 
 #. history stuff
 #: cmdline/apt.cc
 msgid "show list of history"
-msgstr ""
+msgstr "показати список історії"
 
 #: cmdline/apt.cc
 msgid "show info on specific transactions"
-msgstr ""
+msgstr "показати інформацію про певні транзакції"
 
 #: cmdline/apt.cc
 msgid "redo transactions"
-msgstr ""
+msgstr "повторити транзакції"
 
 #: cmdline/apt.cc
 msgid "undo transactions"
-msgstr ""
+msgstr "скасувати транзакції"
 
 #: cmdline/apt.cc
 msgid "rollback transactions"
-msgstr ""
+msgstr "відкотити транзакцій"
 
 #. misc
 #: cmdline/apt.cc
-#, fuzzy
 msgid "edit the source information file"
-msgstr "Зчитування інформації про стан"
+msgstr "редагувати файл інформації про джерела пакунків"
 
 #: cmdline/apt.cc
 msgid "modernize .list files to .sources files"
-msgstr ""
+msgstr "оновити файли .list до файлів .sources"
 
 #: cmdline/apt.cc
-#, fuzzy
-#| msgid "Failed to satisfy %s dependency for %s: %s"
 msgid "satisfy dependency strings"
-msgstr "Неможливо задовольнити залежність типу %s для пакунка %s: %s"
+msgstr "виконати рядки залежностей"
 
 #: cmdline/apt.cc
 msgid "produce a reason trace for the current state of the package"
-msgstr ""
+msgstr "вивести ланцюжок причин поточного стану пакунку"
 
 #: dselect/install
 msgid "Bad default setting!"
-msgstr "Неправильне значення за умовчанням!"
+msgstr "Погане типове налаштування!"
 
 #: dselect/install dselect/update
-#, fuzzy
 msgid "Press [Enter] to continue."
-msgstr "Для продовження натисніть Enter."
+msgstr "Натисніть [Enter], щоб продовжити."
 
 #: dselect/install
 msgid "Do you want to erase any previously downloaded .deb files?"
-msgstr "Чи хочете ви видалити всі раніше завантажені .deb файли?"
+msgstr "Ви хочете видалити всі раніше завантажені файли .deb?"
 
 #: dselect/install
 msgid "Some errors occurred while unpacking. Packages that were installed"
-msgstr ""
-"Під час розпакування виникли якісь помилки. Пакунки, які були встановлені"
+msgstr "Під час розпакування виникли деякі помилки. Встановлені пакунки"
 
 #: dselect/install
 msgid "will be configured. This may result in duplicate errors"
-msgstr "будуть налаштовані. Це може призвести до повторення помилок"
+msgstr "буде налаштовано. Це може призвести до дублювання помилок"
 
 #: dselect/install
 msgid "or errors caused by missing dependencies. This is OK, only the errors"
 msgstr ""
-"або виникнення нових через незадоволені залежності. Це нормально,тільки "
-"помилки"
+"або помилок, спричинених відсутніми залежностями. Це нормально, лише помилки"
 
 #: dselect/install
 msgid ""
 "above this message are important. Please fix them and run [I]nstall again"
 msgstr ""
-"зазначені вище цього повідомлення є важливими. Будь-ласка, виправте їх і "
-"виконайте установку '[I]nstall' ще раз"
+"зазначені вище є важливими. Будь ласка, виправте їх та запустіть "
+"[І]нсталяцію ще раз"
 
 #: dselect/update
 msgid "Merging available information"
@@ -3656,27 +3672,25 @@ msgstr "Об'єднання доступної інформації"
 
 #: ftparchive/apt-ftparchive.cc
 msgid "Package extension list is too long"
-msgstr "Список розширень, припустимих для пакунків, занадто довгий"
+msgstr "Список розширень пакунків занадто довгий"
 
 #: ftparchive/apt-ftparchive.cc
 #, c-format
 msgid "Error processing directory %s"
-msgstr "Помилка обробки директорії %s"
+msgstr "Помилка обробки каталогу %s"
 
 #: ftparchive/apt-ftparchive.cc
 msgid "Source extension list is too long"
-msgstr ""
-"Список розширень, припустимих для пакунків з вихідними текстами, занадто "
-"довгий"
+msgstr "Список розширень джерел занадто довгий"
 
 #: ftparchive/apt-ftparchive.cc
 msgid "Error writing header to contents file"
-msgstr "Помилка запису заголовка в повний перелік вмісту пакунків (Contents)"
+msgstr "Помилка запису заголовка до файлу вмісту"
 
 #: ftparchive/apt-ftparchive.cc
 #, c-format
 msgid "Error processing contents %s"
-msgstr "Помилка обробки повного переліку вмісту пакунків (Contents) %s"
+msgstr "Помилка обробки файлу індексу вмісту %s"
 
 #: ftparchive/apt-ftparchive.cc
 msgid ""
@@ -3719,97 +3733,91 @@ msgid ""
 "  -c=?  Read this configuration file\n"
 "  -o=?  Set an arbitrary configuration option"
 msgstr ""
-"Використання: apt-ftparchive [параметри] команда\n"
-"Команди:  packages binarypath [overridefile [pathprefix]]\n"
-"          sources srcpath [overridefile [pathprefix]]\n"
-"          contents path\n"
-"          release path\n"
-"          generate config [groups]\n"
-"          clean config\n"
+"Використання: apt-ftparchive [опції] команда\n"
+"Команди: packages шлях_бінарні [файл_перевизначень [префікс]]\n"
+"          sources шлях_вихідні [файл_перевизначень [префікс]]\n"
+"          contents шлях\n"
+"          release шлях\n"
+"          generate конфіг [групи]\n"
+"          clean конфіг\n"
 "\n"
-"apt-ftparchive генерує індексні файли архівів Debian. Він підтримує\n"
-"безліч стилів генерації: від повністю автоматичного до функціональної "
-"заміни\n"
-"програм dpkg-scanpackages і dpkg-scansources\n"
+"apt-ftparchive створює індексні файли для архівів Debian.\n"
+"Може працювати як повністю автоматично, так і замінювати утиліти\n"
+"dpkg-scanpackages та dpkg-scansources.\n"
 "\n"
-"apt-ftparchive генерує файли Package (переліки пакунків) для дерева\n"
-"тек, що містять файли .deb. Файл Package містить у собі керуючі\n"
-"поля кожного пакунка, а також хеш MD5 і розмір файлу. Значення керуючих\n"
-"полів \"пріоритет\" (Priority) і \"секція\" (Section) можуть бути змінені з\n"
-"допомогою файлу override.\n"
+"Команда `packages` генерує файл Packages з дерева .deb.\n"
+"Файл містить усі контрольні поля кожного пакунка, а також MD5‑хеш і розмір.\n"
+"Можна використати файл перевизначень для примусового задання Priority і "
+"Section.\n"
 "\n"
-"Крім того, apt-ftparchive може генерувати файли Sources з дерева\n"
-"тек, що містять файли .dsc. Для вказівки файлу override у цьому \n"
-"режимі можна використати параметр --source-override.\n"
+"Команда `sources` генерує файл Sources з дерева .dsc.\n"
+"Опція `--source-override` дозволяє вказати файл перевизначень для вихідних\n"
+"пакунків.\n"
 "\n"
-"Команди 'packages' і 'sources' треба виконувати, перебуваючи в кореневій "
-"теці\n"
-"дерева, що ви хочете обробити. BinaryPath повинен вказувати на місце,\n"
-"з якого починається рекурсивний обхід, а файл перепризначень (override)\n"
-"повинен містити запис про перепризначення керуючих полів. Якщо був "
-"зазначений\n"
-"Pathprefix, то його значення додається до керуючих полів, що містять\n"
-"імена файлів. Приклад використання для архіву Debian:\n"
+"Команди `packages` і `sources` слід запускати з кореня дерева.\n"
+"`шлях_бінарні` має вказувати на базовий каталог пошуку,\n"
+"файл перевизначень містить прапорці перевизначень,\n"
+"а `префікс` додається до назв файлів, якщо задано.\n"
+"\n"
+"Приклад використання:\n"
 "   apt-ftparchive packages dists/potato/main/binary-i386/ > \\\n"
 "               dists/potato/main/binary-i386/Packages\n"
 "\n"
-"Параметри:\n"
-"  -h    Цей текст\n"
-"  --md5 Керування генерацією MD5-хешів\n"
-"  -s=?  Вказати файл перепризначень (override) для пакунків з вихідними "
-"текстами\n"
-"  -q    Не виводити повідомлення в процесі роботи\n"
-"  -d=?  Вказати кешуючу базу даних (не обов'язково)\n"
-"  --no-delink Включити режим налагодження процесу видалення файлів\n"
-"  --contents  Керування генерацією повного переліку вмісту пакунків\n"
-"              (файлу Contents)\n"
-"  -c=?  Використати зазначений конфігураційний файл\n"
-"  -o=?  Вказати довільний параметр конфігурації"
+"\n"
+"Опції:\n"
+"  -h           показати цей текст довідки\n"
+"  --md5        керувати генерацією MD5\n"
+"  -s=?         файл перевизначень для вихідних пакунків\n"
+"  -q           тихий режим\n"
+"  -d=?         вибрати додаткову кешуючу базу даних\n"
+"  --no-delink  увімкнути режим налагодження delink\n"
+"  --contents   керувати генерацією файлу Contents\n"
+"  -c=?         прочитати цей конфігураційний файл\n"
+"  -o=?         задати довільний параметр конфігурації"
 
 #: ftparchive/apt-ftparchive.cc
 msgid "No selections matched"
-msgstr "Збігів не виявлено"
+msgstr "Жоден пакунок не відповідає вибору"
 
 #: ftparchive/apt-ftparchive.cc
 #, c-format
 msgid "Some files are missing in the package file group `%s'"
-msgstr "У групі пакунків '%s' відсутні деякі файли"
+msgstr "Деякі файли відсутні в групі файлів пакунку `%s'"
 
 #: ftparchive/cachedb.cc
 #, c-format
 msgid "DB was corrupted, file renamed to %s.old"
-msgstr "БД була пошкоджена, файл перейменований на %s.old"
+msgstr "База даних пошкоджена, файл перейменовано на %s.old"
 
 #: ftparchive/cachedb.cc
 #, c-format
 msgid "DB is old, attempting to upgrade %s"
-msgstr "БД застаріла, намагаюсь оновити %s"
+msgstr "База даних застаріла, спроба оновлення %s"
 
 #: ftparchive/cachedb.cc
 msgid ""
 "DB format is invalid. If you upgraded from an older version of apt, please "
 "remove and re-create the database."
 msgstr ""
-"Невірний формат БД. Якщо ви оновилися зі старої версії apt, будь-ласка "
-"видаліть і наново створіть базу-даних."
+"Формат бази даних недійсний. Якщо ви оновилися зі старішої версії apt, "
+"видаліть та повторно створіть базу даних."
 
 #: ftparchive/cachedb.cc
 #, c-format
 msgid "Unable to open DB file %s: %s"
-msgstr "Не вдалося відкрити файл БД %s: %s"
+msgstr "Не вдалося відкрити файл бази даних %s: %s"
 
 #: ftparchive/cachedb.cc
-#, fuzzy
 msgid "Failed to read .dsc"
-msgstr "Не вдалося прочитати посилання (readlink) %s"
+msgstr "Не вдалося прочитати .dsc"
 
 #: ftparchive/cachedb.cc
 msgid "Archive has no control record"
-msgstr "В архіві немає запису 'control'"
+msgstr "В архіві немає контрольного запису"
 
 #: ftparchive/cachedb.cc
 msgid "Unable to get a cursor"
-msgstr "Неможливо одержати курсор"
+msgstr "Не вдалося отримати курсор бази даних"
 
 #: ftparchive/contents.cc
 msgid "realloc - Failed to allocate memory"
@@ -3823,19 +3831,19 @@ msgstr "Невідомий алгоритм стиснення '%s'"
 #: ftparchive/multicompress.cc
 #, c-format
 msgid "Compressed output %s needs a compression set"
-msgstr "Для отримання стиснутого виводу %s необхідно ввімкнути стиснення"
+msgstr "Стиснений вихід %s потребує заданих параметрів стиснення"
 
 #: ftparchive/multicompress.cc
 msgid "Failed to create IPC pipe to subprocess"
-msgstr "Не вдалося створити IPC канал для підпроцесу"
+msgstr "Не вдалося створити IPC-канал для підпроцесу"
 
 #: ftparchive/multicompress.cc
 msgid "Failed to fork"
-msgstr "Не вдалося породити процес (fork)"
+msgstr "Не вдалося створити новий процес (fork)"
 
 #: ftparchive/multicompress.cc
 msgid "Compress child"
-msgstr "Процес-нащадок, що виконує пакування"
+msgstr "Підпроцес стиснення"
 
 #: ftparchive/multicompress.cc
 #, c-format
@@ -3844,11 +3852,11 @@ msgstr "Внутрішня помилка, не вдалося створити 
 
 #: ftparchive/multicompress.cc
 msgid "IO to subprocess/file failed"
-msgstr "Помилка уведення/виводу в підпроцес/файл"
+msgstr "Помилка вводу-виводу до підпроцесу/файлу"
 
 #: ftparchive/multicompress.cc
 msgid "Failed to read while computing MD5"
-msgstr "Помилка зчитування під час обчислення MD5"
+msgstr "Не вдалося прочитати під час обчислення MD5"
 
 #: ftparchive/multicompress.cc
 #, c-format
@@ -3863,34 +3871,34 @@ msgstr "Не вдалося відкрити %s"
 #. skip spaces
 #. find end of word
 #: ftparchive/override.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Malformed override %s line %llu (%s)"
-msgstr "Спотворений запис про перепризначення (override) %s на рядку %llu #1"
+msgstr "Неправильно сформоване перевизначення %s рядка %llu (%s)"
 
 #: ftparchive/override.cc
 #, c-format
 msgid "Failed to read the override file %s"
-msgstr "Не вдалося прочитати файл перепризначень (override) %s"
+msgstr "Не вдалося прочитати файл перевизначення %s"
 
 #: ftparchive/override.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Malformed override %s line %llu #1"
-msgstr "Спотворений запис про перепризначення (override) %s на рядку %llu #1"
+msgstr "Неправильно сформоване перевизначення %s рядка %llu #1"
 
 #: ftparchive/override.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Malformed override %s line %llu #2"
-msgstr "Спотворений запис про перепризначення (override) %s на рядку %llu #2"
+msgstr "Неправильно сформоване перевизначення %s рядка %llu #2"
 
 #: ftparchive/override.cc
-#, fuzzy, c-format
+#, c-format
 msgid "Malformed override %s line %llu #3"
-msgstr "Спотворений запис про перепризначення (override) %s на рядку %llu #3"
+msgstr "Неправильно сформоване перевизначення %s рядка %llu #3"
 
 #: ftparchive/writer.cc
 #, c-format
 msgid "W: Unable to read directory %s\n"
-msgstr "У: Не вдалося прочитати директорію %s\n"
+msgstr "У: Не вдалося прочитати каталог %s\n"
 
 #: ftparchive/writer.cc
 #, c-format
@@ -3912,21 +3920,21 @@ msgstr "П: Помилки відносяться до файлу "
 #: ftparchive/writer.cc
 #, c-format
 msgid "Failed to resolve %s"
-msgstr "Не вдалося визначити %s"
+msgstr "Не вдалося розв'язати %s"
 
 #: ftparchive/writer.cc
 msgid "Tree walking failed"
-msgstr "Не вдалося зробити обхід дерева"
+msgstr "Збій при обході дерева"
 
 #: ftparchive/writer.cc
 #, c-format
 msgid "Failed to open %s"
-msgstr "Не вдалося відкрити %s"
+msgstr "Збій при відкритті %s"
 
 #: ftparchive/writer.cc
 #, c-format
 msgid " DeLink %s [%s]\n"
-msgstr "DeLink %s [%s]\n"
+msgstr " Розрив посилання %s [%s]\n"
 
 #: ftparchive/writer.cc
 #, c-format
@@ -3936,31 +3944,31 @@ msgstr "*** Не вдалося створити посилання %s на %s"
 #: ftparchive/writer.cc
 #, c-format
 msgid " DeLink limit of %sB hit.\n"
-msgstr " Перевищено ліміт в %sB в DeLink.\n"
+msgstr " Досягнуто ліміту розриву посилань у %s б.\n"
 
 #: ftparchive/writer.cc
 msgid "Archive had no package field"
-msgstr "Архів не мав поля 'package'"
+msgstr "Архів не мав поля package"
 
 #: ftparchive/writer.cc
-#, fuzzy, c-format
+#, c-format
 msgid "  %.*s has no override entry\n"
-msgstr "  Відсутній запис про перепризначення (override) для %.*s\n"
+msgstr "  %.*s не має запису перевизначення\n"
 
 #: ftparchive/writer.cc
 #, c-format
 msgid "  %.*s maintainer is %.*s not %s\n"
-msgstr "  пакунок %.*s супроводжується %.*s, а не %s\n"
+msgstr "  Супровідником %.*s є %.*s, а не %s\n"
 
 #: ftparchive/writer.cc
-#, fuzzy, c-format
+#, c-format
 msgid "  %.*s has no source override entry\n"
-msgstr "  Відсутній запис про перепризначення вихідних текстів для %.*s\n"
+msgstr "  %.*s не має запису перевизначення для вихідного пакунка\n"
 
 #: ftparchive/writer.cc
-#, fuzzy, c-format
+#, c-format
 msgid "  %.*s has no binary override entry either\n"
-msgstr "  Крім того, відсутній запис про бінарне перепризначення для %.*s\n"
+msgstr "  %.*s не має двійкового запису перевизначення для бінарного пакунка\n"
 
 #: methods/basehttp.cc
 msgid "Waiting for headers"
@@ -3968,23 +3976,23 @@ msgstr "Очікування на заголовки"
 
 #: methods/basehttp.cc
 msgid "The HTTP server sent an invalid reply header"
-msgstr "HTTP сервер відіслав невірний заголовок 'reply'"
+msgstr "HTTP‑сервер надіслав некоректний заголовок відповіді"
 
 #: methods/basehttp.cc
 msgid "Bad header line"
-msgstr "Невірний рядок заголовку"
+msgstr "Неправильний рядок заголовка"
 
 #: methods/basehttp.cc
 msgid "The HTTP server sent an invalid Content-Length header"
-msgstr "HTTP сервер відіслав невірний заголовок 'Content-Length'"
+msgstr "HTTP сервер відіслав некоректний заголовок Content-Length"
 
 #: methods/basehttp.cc
 msgid "The HTTP server sent an invalid Content-Range header"
-msgstr "HTTP сервер відіслав невірний заголовок 'Content-Range'"
+msgstr "HTTP сервер відіслав некоректний заголовок Content-Range"
 
 #: methods/basehttp.cc
 msgid "This HTTP server has broken range support"
-msgstr "Цей HTTP сервер має поламану підтримку 'range'"
+msgstr "Цей HTTP‑сервер має некоректну підтримку діапазонів"
 
 #: methods/basehttp.cc
 msgid "Unknown date format"
@@ -3992,16 +4000,17 @@ msgstr "Невідомий формат дати"
 
 #: methods/basehttp.cc
 msgid "Bad header data"
-msgstr "Погана заголовкова інформація"
+msgstr "Неправильні дані заголовка"
 
 #: methods/basehttp.cc
 msgid "Connection failed"
-msgstr "З'єднання не вдалося"
+msgstr "Помилка підключення"
 
 #: methods/basehttp.cc methods/http.cc
 #, c-format
 msgid "File has unexpected size (%llu != %llu). Mirror sync in progress?"
 msgstr ""
+"Файл має неочікуваний розмір (%llu != %llu). Триває синхронізація дзеркала?"
 
 #: methods/basehttp.cc
 #, c-format
@@ -4009,6 +4018,8 @@ msgid ""
 "Automatically disabled %s due to incorrect response from server/proxy. (man "
 "5 apt.conf)"
 msgstr ""
+"Автоматично вимкнено %s через неправильну відповідь від сервера/проксі. (man "
+"5 apt.conf)"
 
 #: methods/basehttp.cc
 msgid "Internal error"
@@ -4017,15 +4028,15 @@ msgstr "Внутрішня помилка"
 #: methods/cdrom.cc
 #, c-format
 msgid "Unable to read the cdrom database %s"
-msgstr "Неможливо прочитати базу %s з cdrom"
+msgstr "Неможливо прочитати базу даних %s з cdrom"
 
 #: methods/cdrom.cc
 msgid ""
 "Please use apt-cdrom to make this CD-ROM recognized by APT. apt-get update "
 "cannot be used to add new CD-ROMs"
 msgstr ""
-"Будь-ласка запустіть apt-cdrom, щоб APT розпізнав цей CD-ROM, apt-get update "
-"не може додавати нові CD-ROM"
+"Будь ласка, скористайтеся apt-cdrom, щоб APT розпізнав цей CD-ROM. apt-get "
+"update не можна використовувати для додавання нових CD-ROMів"
 
 #: methods/cdrom.cc
 msgid "Wrong CD-ROM"
@@ -4035,7 +4046,7 @@ msgstr "Невірний CD-ROM"
 #, c-format
 msgid "Unable to unmount the CD-ROM in %s, it may still be in use."
 msgstr ""
-"Неможливо відмонтувати CDROM в %s, можливо він все ще використовується."
+"Не вдається відмонтувати CD-ROM у %s, можливо, він ще використовується."
 
 #: methods/cdrom.cc
 msgid "Disk not found."
@@ -4049,7 +4060,7 @@ msgstr "Файл не знайдено"
 #: methods/connect.cc
 #, c-format
 msgid "Direct connection to %s domains is blocked by default."
-msgstr ""
+msgstr "Пряме підключення до %s доменів типово заблоковано."
 
 #: methods/connect.cc
 #, c-format
@@ -4057,10 +4068,9 @@ msgid "[IP: %s %s]"
 msgstr "[IP: %s %s]"
 
 #: methods/connect.cc
-#, fuzzy, c-format
-#| msgid "Connecting to %s (%s)"
+#, c-format
 msgid "Connected to %s (%s)"
-msgstr "З'єднання з %s (%s)"
+msgstr "З'єднано з %s (%s)"
 
 #: methods/connect.cc methods/http.cc
 #, c-format
@@ -4070,12 +4080,12 @@ msgstr "З'єднання з %s (%s)"
 #: methods/connect.cc
 #, c-format
 msgid "Could not create a socket for %s (f=%u t=%u p=%u)"
-msgstr "Неможливо створити сокет для %s (f=%u t=%u p=%u)"
+msgstr "Не вдалось створити сокет для %s (f=%u t=%u p=%u)"
 
 #: methods/connect.cc
 #, c-format
 msgid "Cannot initiate the connection to %s:%s (%s)."
-msgstr "Неможливо почати з'єднання з %s:%s (%s)."
+msgstr "Не вдається ініціювати з'єднання з %s:%s (%s)."
 
 #: methods/connect.cc
 msgid "Failed"
@@ -4084,12 +4094,12 @@ msgstr "Невдача"
 #: methods/connect.cc
 #, c-format
 msgid "Could not connect to %s:%s (%s)."
-msgstr "Неможливо під'єднатися до %s:%s (%s)."
+msgstr "Не вдалось з'єднатися з %s:%s (%s)."
 
 #: methods/connect.cc
 #, c-format
 msgid "Could not connect to %s:%s (%s), connection timed out"
-msgstr "Неможливо з'єднатися з %s:%s (%s), час з'єднання вичерпався"
+msgstr "Не вдалось з'єднатися з %s:%s (%s), час очікування з'єднання минув"
 
 #: methods/connect.cc
 #, c-format
@@ -4099,46 +4109,45 @@ msgstr "З'єднання з %s"
 #: methods/connect.cc
 #, c-format
 msgid "Could not resolve '%s'"
-msgstr "Не можу знайти IP адрес для %s"
+msgstr "Не вдалося знайти сервер ‘%s’"
 
 #: methods/connect.cc
 #, c-format
 msgid "Temporary failure resolving '%s'"
-msgstr "Тимчасова помилка при отриманні IP адреси '%s'"
+msgstr "Тимчасова помилка з'єднання з '%s'"
 
 #: methods/connect.cc
-#, fuzzy, c-format
+#, c-format
 msgid "System error resolving '%s:%s'"
-msgstr "Сталося щось дивне при спробі отримати IP адрес для '%s:%s' (%i - %s)"
+msgstr "Системна помилка під час з'єднання з '%s:%s'"
 
 #: methods/connect.cc
 #, c-format
 msgid "Something wicked happened resolving '%s:%s' (%i - %s)"
-msgstr "Сталося щось дивне при спробі отримати IP адрес для '%s:%s' (%i - %s)"
+msgstr "Щось незвичайне сталося під час з'єднання з '%s:%s' (%i - %s)"
 
 #: methods/connect.cc
 #, c-format
 msgid "Unable to connect to %s:%s:"
-msgstr "Неможливо під'єднатися до %s:%s:"
+msgstr "Неможливо з'єднатись з %s:%s:"
 
 #: methods/copy.cc
-#, fuzzy
 msgid "Failed to stat"
-msgstr "Не вдалося одержати атрибути (stat)"
+msgstr "Не вдалося отримати інформацію про файл"
 
 #: methods/file.cc
 msgid "Invalid URI, local URIS must not start with //"
-msgstr "Невірне посилання (URI), локальні посилання не повинні починатися з //"
+msgstr "Недійсний URI, локальні посилання не повинні починатися з //"
 
 #: methods/gpgv.cc
 #, c-format
 msgid "untrusted public key algorithm: %s"
-msgstr ""
+msgstr "ненадійний алгоритм відкритого ключа: %s"
 
 #: methods/gpgv.cc
 #, c-format
 msgid "%s will be deprecated in a future release"
-msgstr ""
+msgstr "%s стане застарілим у майбутньому випуску"
 
 #. TRANSLATORS: %s is a single techy word like 'NODATA'
 #: methods/gpgv.cc
@@ -4146,57 +4155,53 @@ msgstr ""
 msgid ""
 "Signed file isn't valid, got '%s' (does the network require authentication?)"
 msgstr ""
+"Підписаний файл недійсний, отримано '%s' (мережа вимагає автентифікацію?)"
 
 #: methods/gpgv.cc
 msgid "At least one invalid signature was encountered."
-msgstr "Знайдено як мінімум один невірний підпис."
+msgstr "Виявлено щонайменше один недійсний підпис."
 
 #: methods/gpgv.cc
 msgid ""
 "Internal error: Good signature, but could not determine key fingerprint?!"
 msgstr ""
-"Внутрішня помилка: Вірний підпис (signature), але не можливо визначити його "
-"відбиток?!"
+"Внутрішня помилка: Правильний підпис, але не вдалося визначити відбиток "
+"ключа?!"
 
 #: methods/gpgv.cc
-#, fuzzy
-#| msgid ""
-#| "Could not execute 'apt-key' to verify signature (is gnupg installed?)"
 msgid "Could not execute 'gpgv' to verify signature (is gnupg installed?)"
 msgstr ""
-"Неможливо виконати 'apt-key' для перевірки підпису (чи встановлено gnupg?)"
+"Не вдалося виконати 'gpgv' для перевірки підпису (чи встановлено gnupg?)"
 
 #: methods/gpgv.cc
-#, fuzzy
-#| msgid "Unknown error executing apt-key"
 msgid "Unknown error executing gpgv"
-msgstr "Невідома помилка виконання apt-key"
+msgstr "Невідома помилка під час виконання gpgv"
 
 #. TRANSLATORS: The second %s is the reason and is untranslated for repository owners.
 #: methods/gpgv.cc
 #, c-format
 msgid "Signature by key %s uses weak algorithm (%s)"
-msgstr ""
+msgstr "Підпис ключем %s використовує слабкий алгоритм (%s)"
 
 #: methods/gpgv.cc
 msgid "The following signatures were invalid:\n"
-msgstr "Наступні підписи були невірними:\n"
+msgstr "Наступні підписи були недійсними:\n"
 
 #: methods/gpgv.cc
 msgid ""
 "The following signatures couldn't be verified because the public key is not "
 "available:\n"
 msgstr ""
-"Наступні підписи не можуть бути перевірені, тому що публічний ключ "
-"відсутній:\n"
+"Наступні підписи не вдалося перевірити, оскільки відкритий ключ "
+"недоступний:\n"
 
 #: methods/http.cc
 msgid "Error reading from server. Remote end closed connection"
-msgstr "Помилка зчитування з сервера. Віддалена сторона закрила з'єднання"
+msgstr "Помилка читання з сервера. Віддалена сторона розірвала з'єднання"
 
 #: methods/http.cc
 msgid "Error reading from server"
-msgstr "Помилка зчитування з сервера"
+msgstr "Помилка читання з сервера"
 
 #: methods/http.cc
 msgid "Error writing to file"
@@ -4204,23 +4209,23 @@ msgstr "Помилка запису у файл"
 
 #: methods/http.cc
 msgid "Select failed"
-msgstr "Вибір провалився"
+msgstr "Помилка виклику select"
 
 #: methods/http.cc
 msgid "Connection timed out"
-msgstr "Час очікування з'єднання вийшов"
+msgstr "Час очікування з'єднання минув"
 
 #: methods/http.cc
 msgid "Problem hashing file"
-msgstr "Проблема хешування файла"
+msgstr "Проблема з хешуванням файлу"
 
 #: methods/rred.cc
 msgid "Failed to set modification time"
-msgstr "Не вдалося встановити час модифікації"
+msgstr "Не вдалося встановити час зміни"
 
 #: methods/store.cc
 msgid "Empty files can't be valid archives"
-msgstr "Пусті файли не можуть бути правильними архівами"
+msgstr "Порожні файли не можуть бути дійсними архівами"
 
 #, c-format
 #~ msgid "GPG error: %s: %s"
